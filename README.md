@@ -1,24 +1,26 @@
-# WhatBark Client Releases
+# WhatBark Client Releases (v1.1.0)
 
-Binary distributions for the WhatBark local AI employee connector (`whatbark`).
+Official single-binary distributions for the WhatBark local AI employee connector (`whatbark`).
+This repository retains **only the single latest supported client release**.
 
 - Cloud portal: https://whatbark.com
-- Setup guide: https://whatbark.com/guide
+- Quickstart guide: https://whatbark.com/guide
 
 ## Packages
 
-- `whatbark-darwin-arm64.tar.gz`: macOS (Apple Silicon)
-- `whatbark-darwin-amd64.tar.gz`: macOS (Intel)
-- `whatbark-linux-amd64.tar.gz`: Linux (x86_64)
-- `whatbark-linux-arm64.tar.gz`: Linux (ARM64)
-- `whatbark-windows-amd64.zip`: Windows (x64)
-- `SHA256SUMS.txt`: SHA-256 checksums for all archives
+- `whatbark-darwin-arm64.tar.gz` — macOS (Apple Silicon)
+- `whatbark-darwin-amd64.tar.gz` — macOS (Intel)
+- `whatbark-linux-amd64.tar.gz` — Linux & Windows WSL2 (x86_64)
+- `whatbark-linux-arm64.tar.gz` — Linux & Windows WSL2 (ARM64)
+- `SHA256SUMS.txt` — SHA-256 checksums for all archives
+
+> **Windows 10/11 Users**: Native `.exe` builds are discontinued so all users get full kernel filesystem & intranet sandboxing (`bubblewrap`). Run `wsl --install` once to enable WSL2 (Ubuntu), install `sudo apt-get install -y bubblewrap`, and use the Linux archive inside your Ubuntu terminal.
 
 ## Quick Start
 
 1. Create a workspace on https://whatbark.com and sign in as Boss.
 2. Open `Admin -> Organization`, select AI employees, and click `Reissue tokens` to download the JSON token file.
-3. Extract `whatbark` next to the token file and run (interactive terminals automatically offer one-key registration as a persistent background service across macOS `launchd`, Linux `systemd`, and Windows Task Scheduler):
+3. Extract `whatbark` next to the token file and run (interactive terminals automatically offer one-key registration as a persistent background service via macOS `launchd` or Linux/WSL2 `systemd`):
 
 ```bash
 ./whatbark agent \
