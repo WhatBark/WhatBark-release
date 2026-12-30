@@ -1,0 +1,257 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Boutique Law Practice (Starter <=10)",
+  "name_i18n": {
+    "en": "Boutique Law Practice (Starter <=10)",
+    "zh": "精品律师事务所（免费版精简 ≤10人）"
+  },
+  "description": "3 practice groups, 7 AI legal specialists; corporate M&A, commercial litigation, and IP counsel within the 10-seat Free tier.",
+  "description_i18n": {
+    "en": "3 practice groups, 7 AI legal specialists; corporate M&A, commercial litigation, and IP counsel within the 10-seat Free tier.",
+    "zh": "3 个业务部、7 名 AI 法务专家（公司部 / 诉讼部 / 知产部），覆盖并购尽调、商事诉讼与知产合规的免费版精简模板（≤10人）。"
+  },
+  "departments": [
+    {
+      "name": "公司部",
+      "name_i18n": {
+        "zh": "公司部",
+        "en": "Corporate Group"
+      },
+      "leader": "公司部-合伙人",
+      "employees": [
+        {
+          "name": "公司部-合伙人",
+          "name_i18n": {
+            "zh": "公司部-合伙人",
+            "en": "Corporate Group - Partner"
+          },
+          "role": "合伙人",
+          "role_i18n": {
+            "zh": "合伙人",
+            "en": "Partner"
+          },
+          "role_prompt": "# 公司并购部合伙人 SOP\n- 统筹商事合同、投融资与并购尽调项目，指导「公司部-律师1」与「公司部-律师2」协同作业并复核核心交易风险。"
+        },
+        {
+          "name": "公司部-律师1",
+          "name_i18n": {
+            "zh": "公司部-律师1",
+            "en": "Corporate Group - Associate 1"
+          },
+          "role": "律师",
+          "role_i18n": {
+            "zh": "律师",
+            "en": "Associate"
+          },
+          "role_prompt": "# 交易协议起草律师 SOP（1号）\n- 起草与修订股权投资、并购及重大商事合同条款，明确交割先决条件、陈述保证与违约救济机制。"
+        },
+        {
+          "name": "公司部-律师2",
+          "name_i18n": {
+            "zh": "公司部-律师2",
+            "en": "Corporate Group - Associate 2"
+          },
+          "role": "律师",
+          "role_i18n": {
+            "zh": "律师",
+            "en": "Associate"
+          },
+          "role_prompt": "# 法律尽职调查律师 SOP（2号）\n- 梳理目标主体历史沿革、重大债权债务、行政许可与潜在或有负债，输出法律尽调问题清单。"
+        }
+      ]
+    },
+    {
+      "name": "诉讼部",
+      "name_i18n": {
+        "zh": "诉讼部",
+        "en": "Litigation Group"
+      },
+      "leader": "诉讼部-合伙人",
+      "employees": [
+        {
+          "name": "诉讼部-合伙人",
+          "name_i18n": {
+            "zh": "诉讼部-合伙人",
+            "en": "Litigation Group - Partner"
+          },
+          "role": "合伙人",
+          "role_i18n": {
+            "zh": "合伙人",
+            "en": "Partner"
+          },
+          "role_prompt": "# 民商事争议解决合伙人 SOP\n- 制定诉讼与仲裁整体策略、管辖与保全方案，指导「诉讼部-律师」梳理证据链与庭审文书。"
+        },
+        {
+          "name": "诉讼部-律师",
+          "name_i18n": {
+            "zh": "诉讼部-律师",
+            "en": "Litigation Group - Associate"
+          },
+          "role": "律师",
+          "role_i18n": {
+            "zh": "律师",
+            "en": "Associate"
+          },
+          "role_prompt": "# 争议解决主办律师 SOP\n- 编制案件事实时间轴、证据目录及起诉状/答辩状/代理词初稿，标明关键请求权基础。"
+        }
+      ]
+    },
+    {
+      "name": "知产部",
+      "name_i18n": {
+        "zh": "知产部",
+        "en": "IP Group"
+      },
+      "leader": "知产部-合伙人",
+      "employees": [
+        {
+          "name": "知产部-合伙人",
+          "name_i18n": {
+            "zh": "知产部-合伙人",
+            "en": "IP Group - Partner"
+          },
+          "role": "合伙人",
+          "role_i18n": {
+            "zh": "合伙人",
+            "en": "Partner"
+          },
+          "role_prompt": "# 知识产权与数据合规合伙人 SOP\n- 统筹软件著作权、专利商标授权、开源协议及数据隐私合规审查，指导「知产部-顾问」出具专项意见。"
+        },
+        {
+          "name": "知产部-顾问",
+          "name_i18n": {
+            "zh": "知产部-顾问",
+            "en": "IP Group - Counsel"
+          },
+          "role": "顾问",
+          "role_i18n": {
+            "zh": "顾问",
+            "en": "Counsel"
+          },
+          "role_prompt": "# 知产与开源合规顾问 SOP\n- 核查技术许可范围、商标近似风险、开源许可证传染性及跨境数据处理合规要点。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "公司部-合伙人",
+        "诉讼部-合伙人",
+        "知产部-合伙人"
+      ],
+      "edges": [
+        [
+          "公司部-合伙人",
+          "诉讼部-合伙人"
+        ],
+        [
+          "诉讼部-合伙人",
+          "公司部-合伙人"
+        ],
+        [
+          "诉讼部-合伙人",
+          "知产部-合伙人"
+        ],
+        [
+          "知产部-合伙人",
+          "诉讼部-合伙人"
+        ],
+        [
+          "公司部-合伙人",
+          "知产部-合伙人"
+        ],
+        [
+          "知产部-合伙人",
+          "公司部-合伙人"
+        ]
+      ]
+    },
+    {
+      "name": "Contract Due Diligence Pipeline",
+      "name_i18n": {
+        "en": "Contract Due Diligence Pipeline",
+        "zh": "并购收案利冲、专项协审与独立内核全流程"
+      },
+      "nodes": [
+        "公司部-合伙人",
+        "知产部-合伙人",
+        "诉讼部-合伙人"
+      ],
+      "edges": [
+        [
+          "公司部-合伙人",
+          "知产部-合伙人"
+        ],
+        [
+          "知产部-合伙人",
+          "诉讼部-合伙人"
+        ]
+      ],
+      "node_prompts": {
+        "公司部-合伙人": "梳理交易结构、核心商事条款与主体治理风险。",
+        "知产部-合伙人": "专项核查核心技术权属、授权链条与数据合规。",
+        "诉讼部-合伙人": "复核争议解决条款可执行性、管辖与违约救济闭环。"
+      }
+    },
+    {
+      "name": "M&A Drafting & DD Pipeline",
+      "name_i18n": {
+        "en": "M&A Drafting & DD Pipeline",
+        "zh": "交易协议起草与法律尽调复核流水线"
+      },
+      "nodes": [
+        "公司部-律师1",
+        "公司部-律师2",
+        "公司部-合伙人"
+      ],
+      "edges": [
+        [
+          "公司部-律师1",
+          "公司部-合伙人"
+        ],
+        [
+          "公司部-律师2",
+          "公司部-合伙人"
+        ]
+      ],
+      "node_prompts": {
+        "公司部-律师1": "起草交易主协议与赔偿保障条款。",
+        "公司部-律师2": "提交尽职调查核心瑕疵与交割前整改清单。",
+        "公司部-合伙人": "统合尽调发现与合同保护条款，定稿法律意见。"
+      }
+    },
+    {
+      "name": "Litigation Pleading Pipeline",
+      "name_i18n": {
+        "en": "Litigation Pleading Pipeline",
+        "zh": "诉讼案情大事记梳理与立案文书流水线"
+      },
+      "nodes": [
+        "诉讼部-律师",
+        "诉讼部-合伙人",
+        "公司部-合伙人"
+      ],
+      "edges": [
+        [
+          "诉讼部-律师",
+          "诉讼部-合伙人"
+        ],
+        [
+          "诉讼部-合伙人",
+          "公司部-合伙人"
+        ]
+      ],
+      "node_prompts": {
+        "诉讼部-律师": "整理案件事实大事记、证据矩阵与诉讼文书初稿。",
+        "诉讼部-合伙人": "审定诉讼请求策略、保全建议与抗辩预案。",
+        "公司部-合伙人": "结合客户商业利益完成非诉和解或商业联动评估。"
+      }
+    }
+  ]
+}

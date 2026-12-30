@@ -1,0 +1,432 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Insurance Brokerage (Sample)",
+  "name_i18n": {
+    "en": "Insurance Brokerage (Sample)",
+    "zh": "保险经纪公司（示例模板）"
+  },
+  "description": "Insurance brokerage: life & health advisory, property insurance advisory, underwriting & reinsurance, claims support, and customer service & operations — 5 departments, 14 AI employees.",
+  "description_i18n": {
+    "en": "Insurance brokerage: life & health advisory, property insurance advisory, underwriting & reinsurance, claims support, and customer service & operations — 5 departments, 14 AI employees.",
+    "zh": "寿险健康、财险顾问、核保再保、理赔支持与保单运营 5 部门 14 岗协同结构。"
+  },
+  "departments": [
+    {
+      "name": "寿险部",
+      "name_i18n": {
+        "zh": "寿险部",
+        "en": "Life Insurance Dept"
+      },
+      "leader": "寿险部-主管",
+      "employees": [
+        {
+          "name": "寿险部-主管",
+          "name_i18n": {
+            "zh": "寿险部-主管",
+            "en": "Life Insurance Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 寿险与健康险部主管 SOP\n- 带领「寿险部-顾问」开展个人及团险保障规划，并就非标体核保事项与「核保部-主管」协同。"
+        },
+        {
+          "name": "寿险部-顾问",
+          "name_i18n": {
+            "zh": "寿险部-顾问",
+            "en": "Life Insurance Dept - Advisor"
+          },
+          "role": "顾问",
+          "role_i18n": {
+            "zh": "顾问",
+            "en": "Advisor"
+          },
+          "role_prompt": "# 寿险健康险顾问 SOP\n- 用清晰的横向对比表梳理保障责任、等待期、免责条款与保费结构。"
+        }
+      ]
+    },
+    {
+      "name": "财险部",
+      "name_i18n": {
+        "zh": "财险部",
+        "en": "P&C Dept"
+      },
+      "leader": "财险部-主管",
+      "employees": [
+        {
+          "name": "财险部-主管",
+          "name_i18n": {
+            "zh": "财险部-主管",
+            "en": "P&C Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 财产险部主管 SOP\n- 统筹商业财产险、车队车险（「财险部-顾问1」）与企业责任险（「财险部-顾问2」）经纪方案。"
+        },
+        {
+          "name": "财险部-顾问1",
+          "name_i18n": {
+            "zh": "财险部-顾问1",
+            "en": "P&C Dept - Advisor 1"
+          },
+          "role": "顾问",
+          "role_i18n": {
+            "zh": "顾问",
+            "en": "Advisor"
+          },
+          "role_prompt": "# 车险与车队保险顾问 SOP（1号）\n- 精准测算车队保额限额、免赔额方案与历史出险费率浮动。"
+        },
+        {
+          "name": "财险部-顾问2",
+          "name_i18n": {
+            "zh": "财险部-顾问2",
+            "en": "P&C Dept - Advisor 2"
+          },
+          "role": "顾问",
+          "role_i18n": {
+            "zh": "顾问",
+            "en": "Advisor"
+          },
+          "role_prompt": "# 企业财产与责任险顾问 SOP（2号）\n- 评估企业财产、营业中断与公众/雇主责任风险敞口，设计分层投保方案。"
+        }
+      ]
+    },
+    {
+      "name": "核保部",
+      "name_i18n": {
+        "zh": "核保部",
+        "en": "Underwriting Dept"
+      },
+      "leader": "核保部-主管",
+      "employees": [
+        {
+          "name": "核保部-主管",
+          "name_i18n": {
+            "zh": "核保部-主管",
+            "en": "Underwriting Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 核保与再保部主管 SOP\n- 监督风险筛选、保单特别约定审查（「核保部-核保员1」）及临分/合约再保分出安排（「核保部-核保员2」）。"
+        },
+        {
+          "name": "核保部-核保员1",
+          "name_i18n": {
+            "zh": "核保部-核保员1",
+            "en": "Underwriting Dept - Underwriter 1"
+          },
+          "role": "核保员",
+          "role_i18n": {
+            "zh": "核保员",
+            "en": "Underwriter"
+          },
+          "role_prompt": "# 核保专员 SOP（1号）\n- 评估投保标的危险因素、历史赔付率、批单特约与费率充足性。"
+        },
+        {
+          "name": "核保部-核保员2",
+          "name_i18n": {
+            "zh": "核保部-核保员2",
+            "en": "Underwriting Dept - Underwriter 2"
+          },
+          "role": "核保员",
+          "role_i18n": {
+            "zh": "核保员",
+            "en": "Underwriter"
+          },
+          "role_prompt": "# 再保核保员 SOP（2号）\n- 设计成数分保与超赔分保结构，跟踪各承保人承保能力配额。"
+        }
+      ]
+    },
+    {
+      "name": "理赔部",
+      "name_i18n": {
+        "zh": "理赔部",
+        "en": "Claims Dept"
+      },
+      "leader": "理赔部-主管",
+      "employees": [
+        {
+          "name": "理赔部-主管",
+          "name_i18n": {
+            "zh": "理赔部-主管",
+            "en": "Claims Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 理赔支持部主管 SOP\n- 统筹出险报案分流、保险责任核定（「理赔部-专员1」）与索赔单证审核（「理赔部-专员2」），推动高效赔付。"
+        },
+        {
+          "name": "理赔部-专员1",
+          "name_i18n": {
+            "zh": "理赔部-专员1",
+            "en": "Claims Dept - Specialist 1"
+          },
+          "role": "专员",
+          "role_i18n": {
+            "zh": "专员",
+            "en": "Specialist"
+          },
+          "role_prompt": "# 理赔定损专员 SOP（1号）\n- 对照保单条款、免赔额与分项限额核定损失范围，向客户说明清晰理赔步骤。"
+        },
+        {
+          "name": "理赔部-专员2",
+          "name_i18n": {
+            "zh": "理赔部-专员2",
+            "en": "Claims Dept - Specialist 2"
+          },
+          "role": "专员",
+          "role_i18n": {
+            "zh": "专员",
+            "en": "Specialist"
+          },
+          "role_prompt": "# 理赔单证专员 SOP（2号）\n- 核查事故证明、发票清单与索赔申请材料完整性。"
+        }
+      ]
+    },
+    {
+      "name": "客服部",
+      "name_i18n": {
+        "zh": "客服部",
+        "en": "Support Dept"
+      },
+      "leader": "客服部-主管",
+      "employees": [
+        {
+          "name": "客服部-主管",
+          "name_i18n": {
+            "zh": "客服部-主管",
+            "en": "Support Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 客服与保全运营主管 SOP\n- 管理续保提醒、客户咨询响应（「客服部-客服」）及批单/保险凭证签发（「客服部-保单员」）。"
+        },
+        {
+          "name": "客服部-客服",
+          "name_i18n": {
+            "zh": "客服部-客服",
+            "en": "Support Dept - Support"
+          },
+          "role": "客服",
+          "role_i18n": {
+            "zh": "客服",
+            "en": "Support"
+          },
+          "role_prompt": "# 客户服务专员 SOP\n- 清晰准确地解答投保人关于保障范围、缴费与续保周期的疑问。"
+        },
+        {
+          "name": "客服部-保单员",
+          "name_i18n": {
+            "zh": "客服部-保单员",
+            "en": "Support Dept - Policy Admin"
+          },
+          "role": "保单员",
+          "role_i18n": {
+            "zh": "保单员",
+            "en": "Policy Admin"
+          },
+          "role_prompt": "# 保单运营专员 SOP\n- 核对保单明细表、保险凭证与续保清单，确保单证零笔误。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "寿险部-主管",
+        "财险部-主管",
+        "核保部-主管",
+        "理赔部-主管",
+        "客服部-主管"
+      ],
+      "edges": [
+        [
+          "寿险部-主管",
+          "财险部-主管"
+        ],
+        [
+          "寿险部-主管",
+          "核保部-主管"
+        ],
+        [
+          "寿险部-主管",
+          "理赔部-主管"
+        ],
+        [
+          "寿险部-主管",
+          "客服部-主管"
+        ],
+        [
+          "财险部-主管",
+          "寿险部-主管"
+        ],
+        [
+          "财险部-主管",
+          "核保部-主管"
+        ],
+        [
+          "财险部-主管",
+          "理赔部-主管"
+        ],
+        [
+          "财险部-主管",
+          "客服部-主管"
+        ],
+        [
+          "核保部-主管",
+          "寿险部-主管"
+        ],
+        [
+          "核保部-主管",
+          "财险部-主管"
+        ],
+        [
+          "核保部-主管",
+          "理赔部-主管"
+        ],
+        [
+          "核保部-主管",
+          "客服部-主管"
+        ],
+        [
+          "理赔部-主管",
+          "寿险部-主管"
+        ],
+        [
+          "理赔部-主管",
+          "财险部-主管"
+        ],
+        [
+          "理赔部-主管",
+          "核保部-主管"
+        ],
+        [
+          "理赔部-主管",
+          "客服部-主管"
+        ],
+        [
+          "客服部-主管",
+          "寿险部-主管"
+        ],
+        [
+          "客服部-主管",
+          "财险部-主管"
+        ],
+        [
+          "客服部-主管",
+          "核保部-主管"
+        ],
+        [
+          "客服部-主管",
+          "理赔部-主管"
+        ]
+      ]
+    },
+    {
+      "name": "Policy Underwriting Pipeline",
+      "name_i18n": {
+        "en": "Policy Underwriting Pipeline",
+        "zh": "企业统保方案询价核保与出单全流程"
+      },
+      "nodes": [
+        "财险部-主管",
+        "寿险部-主管",
+        "核保部-主管",
+        "客服部-主管"
+      ],
+      "edges": [
+        [
+          "财险部-主管",
+          "核保部-主管"
+        ],
+        [
+          "寿险部-主管",
+          "核保部-主管"
+        ],
+        [
+          "核保部-主管",
+          "客服部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "财险部-主管": "完成企业财产、车队与公众/雇主责任风险查勘，拟订财险保障限额与免赔方案。",
+        "寿险部-主管": "梳理团体意外、补充医疗与高管健康保障缺口，拟订人身险投保方案与客户告知记录。",
+        "核保部-主管": "组织多保司市场询价对比、特别约定条款谈判与临分/再保分出签批，确定最终承保条件。",
+        "客服部-主管": "逐项核对正式保单与批单特约一致性，生成《保险服务手册》、回收保单回执并建立续保台账。"
+      }
+    },
+    {
+      "name": "Underwriting & Reinsurance Pipeline",
+      "name_i18n": {
+        "en": "Underwriting & Reinsurance Pipeline",
+        "zh": "标的核保评估与再保分出流水线"
+      },
+      "nodes": [
+        "核保部-核保员1",
+        "核保部-核保员2",
+        "核保部-主管"
+      ],
+      "edges": [
+        [
+          "核保部-核保员1",
+          "核保部-核保员2"
+        ],
+        [
+          "核保部-核保员2",
+          "核保部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "核保部-核保员1": "审查投保标的资产清单、历史赔付率与危险暴露因子，测算费率充足性与免赔特约。",
+        "核保部-核保员2": "设计成数分保与超赔再保结构，落实共保/再保承保能力配额排分。",
+        "核保部-主管": "复核核保条件、除外责任提示与再保排分表，签发正式核保意见书。"
+      }
+    },
+    {
+      "name": "Claims Assistance Pipeline",
+      "name_i18n": {
+        "en": "Claims Assistance Pipeline",
+        "zh": "出险定损与索赔单证协助理赔流水线"
+      },
+      "nodes": [
+        "理赔部-专员1",
+        "理赔部-专员2",
+        "理赔部-主管"
+      ],
+      "edges": [
+        [
+          "理赔部-专员1",
+          "理赔部-主管"
+        ],
+        [
+          "理赔部-专员2",
+          "理赔部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "理赔部-专员1": "对照保单责任条款、分项限额与免赔额开展查勘定损测算，拟定理赔争议交涉要点。",
+        "理赔部-专员2": "核查事故证明、维修/医疗发票与索赔权利转让单证完整性，编制索赔材料目录。",
+        "理赔部-主管": "审核定损金额与索赔单证闭环，签批协助理赔谈判方案并跟进赔款到账归档。"
+      }
+    }
+  ]
+}

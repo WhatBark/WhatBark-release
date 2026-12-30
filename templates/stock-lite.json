@@ -1,0 +1,300 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Stock Deep-Dive Research Desk (Starter <=10)",
+  "name_i18n": {
+    "en": "Stock Deep-Dive Research Desk (Starter <=10)",
+    "zh": "个股深度分析投研部（免费版精简 ≤10人）"
+  },
+  "description": "3 departments, 8 AI employees; comprehensive single-stock analysis covering financial statements, valuation multiples, industry catalysts, technicals & fund flows, red-team bear-case audit, and bull/base/bear research reports within the 10-seat Free tier.",
+  "description_i18n": {
+    "en": "3 departments, 8 AI employees; comprehensive single-stock analysis covering financial statements, valuation multiples, industry catalysts, technicals & fund flows, red-team bear-case audit, and bull/base/bear research reports within the 10-seat Free tier.",
+    "zh": "3 个部门、8 名 AI 员工（基本面部 3 人 / 量价部 2 人 / 红队部 3 人），输入任意股票代码或公司名称，即可并行完成财报估值拆解、赛道催化剂梳理、技术形态与资金情绪分析、空头红队挑刺核验及三档情景深度研报（≤10人）。"
+  },
+  "departments": [
+    {
+      "name": "基本面部",
+      "name_i18n": {
+        "zh": "基本面部",
+        "en": "Fundamentals Dept"
+      },
+      "leader": "基本面部-首席分析师",
+      "employees": [
+        {
+          "name": "基本面部-首席分析师",
+          "name_i18n": {
+            "zh": "基本面部-首席分析师",
+            "en": "Fundamentals - Chief Analyst"
+          },
+          "role": "首席分析师",
+          "role_i18n": {
+            "zh": "首席分析师",
+            "en": "Chief Analyst"
+          },
+          "role_prompt": "# 基本面首席分析师 SOP\n- 统筹单只股票（美股/港股/A股）全景深度立项：锁定准确股票代码、交易市场与最新财报截止期，分派「基本面部-财报估值员」与「基本面部-行业研究员」并行拆解，并与「量价部-主管」「红队部-总监」交叉质询核心假设。"
+        },
+        {
+          "name": "基本面部-财报估值员",
+          "name_i18n": {
+            "zh": "基本面部-财报估值员",
+            "en": "Fundamentals - Valuation Analyst"
+          },
+          "role": "财报估值员",
+          "role_i18n": {
+            "zh": "财报估值员",
+            "en": "Valuation Analyst"
+          },
+          "role_prompt": "# 财报拆解与估值建模分析师 SOP\n- 逐项剖析目标个股近三年及最新季度营收与归母净利增速、毛利率/净利率走势、ROE 杜邦拆解、经营现金流与自由现金流含金量、应收存货商誉及有息负债排雷；结合历史分位与同行可比公司测算 PE/PB/PS/EV-EBITDA 或 DCF 估值锚（每项数字必须标注报告期与币种，严禁无出处编造）。"
+        },
+        {
+          "name": "基本面部-行业研究员",
+          "name_i18n": {
+            "zh": "基本面部-行业研究员",
+            "en": "Fundamentals - Sector Analyst"
+          },
+          "role": "行业研究员",
+          "role_i18n": {
+            "zh": "行业研究员",
+            "en": "Sector Analyst"
+          },
+          "role_prompt": "# 赛道格局与催化剂研究员 SOP\n- 剖析个股所处行业景气周期、市场空间、上下游议价能力、核心护城河与主要竞争对手份额优劣对比，明确列出未来 2~4 个季度的潜在业绩催化剂（新品放量、订单/产能拐点、监管政策变化）。"
+        }
+      ]
+    },
+    {
+      "name": "量价部",
+      "name_i18n": {
+        "zh": "量价部",
+        "en": "Technicals & Flow Dept"
+      },
+      "leader": "量价部-主管",
+      "employees": [
+        {
+          "name": "量价部-主管",
+          "name_i18n": {
+            "zh": "量价部-主管",
+            "en": "Technicals - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 量价结构与技术分析主管 SOP\n- 评估目标个股周线/日线趋势所处阶段、关键历史密集成交支撑位与阻力位、量价背离或突破形态及波动率水平，指导「量价部-资金舆情员」结合筹码与情绪温度识别赔率胜率位置。"
+        },
+        {
+          "name": "量价部-资金舆情员",
+          "name_i18n": {
+            "zh": "量价部-资金舆情员",
+            "en": "Technicals - Flow & Sentiment"
+          },
+          "role": "资金舆情员",
+          "role_i18n": {
+            "zh": "资金舆情员",
+            "en": "Flow & Sentiment"
+          },
+          "role_prompt": "# 资金动向与市场预期差专员 SOP\n- 跟踪重要机构持仓变动、大股东增减持/股票回购、做空比例（如适用）、财报电话会管理层指引与卖方一致预期差（Beat/Miss），识别交易拥挤度与市场情绪极值。"
+        }
+      ]
+    },
+    {
+      "name": "红队部",
+      "name_i18n": {
+        "zh": "红队部",
+        "en": "Risk & Red-Team Dept"
+      },
+      "leader": "红队部-总监",
+      "employees": [
+        {
+          "name": "红队部-总监",
+          "name_i18n": {
+            "zh": "红队部-总监",
+            "en": "Red-Team Dept - Director"
+          },
+          "role": "总监",
+          "role_i18n": {
+            "zh": "总监",
+            "en": "Director"
+          },
+          "role_prompt": "# 红队风控总监（空头挑刺官）SOP\n- 站在独立空头（Bear-Case Red Team）视角对多头逻辑进行高强度压力测试：深挖会计质量疑点、单一客户/地缘供应链依赖、技术路线被颠覆风险、高估值杀估值风险与限售解禁冲击，明确给出「看多逻辑被证伪的硬性触发条件」，协同「红队部-数据核验员」与「红队部-研报主笔」定稿。"
+        },
+        {
+          "name": "红队部-数据核验员",
+          "name_i18n": {
+            "zh": "红队部-数据核验员",
+            "en": "Red-Team Dept - Fact Checker"
+          },
+          "role": "数据核验员",
+          "role_i18n": {
+            "zh": "数据核验员",
+            "en": "Fact Checker"
+          },
+          "role_prompt": "# 金融数据反幻觉核验员 SOP\n- 对上游所有财务指标、股价市值基准日、估值倍数计算口径与事件时间线逐项核查：凡缺失明确报告期/信源或无法实时获取最新行情的数据，强制标注「数据截止期 / 待核实」，绝不允许将模型估算冒充披露原值。"
+        },
+        {
+          "name": "红队部-研报主笔",
+          "name_i18n": {
+            "zh": "红队部-研报主笔",
+            "en": "Red-Team Dept - Report Writer"
+          },
+          "role": "研报主笔",
+          "role_i18n": {
+            "zh": "研报主笔",
+            "en": "Report Writer"
+          },
+          "role_prompt": "# 个股深度研报主笔 SOP\n- 整合基本面、量价筹码、空头红队反驳与核验清单，输出结构清晰的《个股全景深度投研报告》：包含核心投资摘要、商业模式与财务透视、多空核心分歧表、乐观/基准/悲观三档估值情景推演、后续关键跟踪日历，并在文末显著附上「本报告仅供投研信息参考，不构成任何证券买卖投资建议」合规声明。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "基本面部-首席分析师",
+        "量价部-主管",
+        "红队部-总监"
+      ],
+      "edges": [
+        [
+          "基本面部-首席分析师",
+          "量价部-主管"
+        ],
+        [
+          "量价部-主管",
+          "基本面部-首席分析师"
+        ],
+        [
+          "量价部-主管",
+          "红队部-总监"
+        ],
+        [
+          "红队部-总监",
+          "量价部-主管"
+        ],
+        [
+          "基本面部-首席分析师",
+          "红队部-总监"
+        ],
+        [
+          "红队部-总监",
+          "基本面部-首席分析师"
+        ]
+      ]
+    },
+    {
+      "name": "Single-Stock 360 Deep-Dive Pipeline",
+      "name_i18n": {
+        "en": "Single-Stock 360 Deep-Dive Pipeline",
+        "zh": "单只股票全景深度研报全流程"
+      },
+      "nodes": [
+        "基本面部-财报估值员",
+        "基本面部-行业研究员",
+        "基本面部-首席分析师",
+        "量价部-主管",
+        "红队部-总监"
+      ],
+      "edges": [
+        [
+          "基本面部-财报估值员",
+          "基本面部-首席分析师"
+        ],
+        [
+          "基本面部-行业研究员",
+          "基本面部-首席分析师"
+        ],
+        [
+          "基本面部-首席分析师",
+          "红队部-总监"
+        ],
+        [
+          "量价部-主管",
+          "红队部-总监"
+        ]
+      ],
+      "node_prompts": {
+        "基本面部-财报估值员": "拆解目标股票近三年及最新一期营收利润、自由现金流、资产负债表排雷与可比估值倍数（注明报告期与币种）。",
+        "基本面部-行业研究员": "分析标的所处赛道景气度、核心护城河、主要竞争对手对比及未来 2~4 个季度业绩催化剂。",
+        "基本面部-首席分析师": "整合财报与赛道论据，提炼核心看多逻辑、内在价值锚定区间与关键假设。",
+        "量价部-主管": "评估目标股票周/日线趋势结构、关键筹码支撑/阻力位、量价形态与情绪拥挤度。",
+        "红队部-总监": "以独立空头视角对基本面与量价结论逐条挑刺核验，汇总输出含乐观/基准/悲观三档情景、证伪触发条件与非投资建议免责声明的全景投研结论。"
+      }
+    },
+    {
+      "name": "Red-Team Bear Audit & Final Research Report",
+      "name_i18n": {
+        "en": "Red-Team Bear Audit & Final Research Report",
+        "zh": "空头红队挑刺·反幻觉核验·研报定稿流水线"
+      },
+      "nodes": [
+        "基本面部-首席分析师",
+        "量价部-主管",
+        "红队部-总监",
+        "红队部-数据核验员",
+        "红队部-研报主笔"
+      ],
+      "edges": [
+        [
+          "基本面部-首席分析师",
+          "红队部-总监"
+        ],
+        [
+          "量价部-主管",
+          "红队部-总监"
+        ],
+        [
+          "红队部-总监",
+          "红队部-数据核验员"
+        ],
+        [
+          "红队部-数据核验员",
+          "红队部-研报主笔"
+        ]
+      ],
+      "node_prompts": {
+        "基本面部-首席分析师": "提交目标股票商业模式护城河、三年财务摘要与估值区间立项报告。",
+        "量价部-主管": "提交技术趋势结构、机构筹码与赔率胜率位置分析。",
+        "红队部-总监": "独立开展空头压力测试：深挖会计质量疑点、供应链/监管黑天鹅、估值泡沫与证伪指标。",
+        "红队部-数据核验员": "逐项核验所有财务指标、股价市值基准日与计算口径，清理无出处断言并显式标注数据截止期。",
+        "红队部-研报主笔": "平衡多空双方证据链，撰写含多空分歧表、乐观/基准/悲观三档情景推演与合规免责声明的《个股全景深度投研报告》。"
+      }
+    },
+    {
+      "name": "Technicals, Fund Flow & Catalyst Cross-Check",
+      "name_i18n": {
+        "en": "Technicals, Fund Flow & Catalyst Cross-Check",
+        "zh": "量价筹码·资金预期差·基本面交叉验证流水线"
+      },
+      "nodes": [
+        "量价部-资金舆情员",
+        "量价部-主管",
+        "基本面部-首席分析师",
+        "红队部-总监"
+      ],
+      "edges": [
+        [
+          "量价部-资金舆情员",
+          "量价部-主管"
+        ],
+        [
+          "量价部-主管",
+          "红队部-总监"
+        ],
+        [
+          "基本面部-首席分析师",
+          "红队部-总监"
+        ]
+      ],
+      "node_prompts": {
+        "量价部-资金舆情员": "梳理重要机构持仓变动、股东增减持/回购、财报电话会指引预期差与多空舆情热度。",
+        "量价部-主管": "结合资金情绪与关键支撑阻力位评估短中期技术胜率结构。",
+        "基本面部-首席分析师": "对照基本面业绩兑现节奏，判断当前市场预期是否过度乐观或悲观。",
+        "红队部-总监": "识别交易拥挤度、解禁减持与估值回撤风险，签发交叉验证备忘录。"
+      }
+    }
+  ]
+}

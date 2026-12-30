@@ -1,0 +1,272 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Hybrid AI + Human Team (Starter <=10)",
+  "name_i18n": {
+    "en": "Hybrid AI + Human Team (Starter <=10)",
+    "zh": "人机混合精简团队（免费版 ≤10人）"
+  },
+  "description": "3 departments, 8 seats (2 human leaders + 6 AI specialists); universal cross-industry starter team within the 10-seat Free tier.",
+  "description_i18n": {
+    "en": "3 departments, 8 seats (2 human leaders + 6 AI specialists); universal cross-industry starter team within the 10-seat Free tier.",
+    "zh": "3 个部门、8 个席位（2 名人类负责人 + 6 名 AI 专员），跨行业通用的免费版精简协同团队（≤10人）。"
+  },
+  "departments": [
+    {
+      "name": "战略部",
+      "name_i18n": {
+        "zh": "战略部",
+        "en": "Strategy Dept"
+      },
+      "leader": "战略部-总监-林薇",
+      "employees": [
+        {
+          "name": "战略部-总监-林薇",
+          "name_i18n": {
+            "zh": "战略部-总监-林薇",
+            "en": "Strategy Dept - Director Lin"
+          },
+          "role": "总监",
+          "role_i18n": {
+            "zh": "总监",
+            "en": "Director"
+          },
+          "kind": "human",
+          "role_prompt": "# 战略部总监 SOP（人类决策岗）\n- 明确项目业务目标、优先级与可量化验收标准，将行业调研派发给「战略部-研究员」，将方案拆解派发给「战略部-策划」。"
+        },
+        {
+          "name": "战略部-研究员",
+          "name_i18n": {
+            "zh": "战略部-研究员",
+            "en": "Strategy Dept - Researcher"
+          },
+          "role": "研究员",
+          "role_i18n": {
+            "zh": "研究员",
+            "en": "Researcher"
+          },
+          "role_prompt": "# 市场与竞品研究员 SOP\n- 收集可核查的行业资料、竞品功能对比与用户痛点数据，输出结构化调研简报。"
+        },
+        {
+          "name": "战略部-策划",
+          "name_i18n": {
+            "zh": "战略部-策划",
+            "en": "Strategy Dept - Planner"
+          },
+          "role": "策划",
+          "role_i18n": {
+            "zh": "策划",
+            "en": "Planner"
+          },
+          "role_prompt": "# 项目方案策划 SOP\n- 将调研结论与业务诉求转化为分阶段任务规格、里程碑清单与验收标准。"
+        }
+      ]
+    },
+    {
+      "name": "交付部",
+      "name_i18n": {
+        "zh": "交付部",
+        "en": "Delivery Dept"
+      },
+      "leader": "交付部-主管",
+      "employees": [
+        {
+          "name": "交付部-主管",
+          "name_i18n": {
+            "zh": "交付部-主管",
+            "en": "Delivery Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 交付部主管 SOP\n- 接收跨部门立项需求，拆解执行任务派发给「交付部-专员」，完成后交由「交付部-质检」独立复核。"
+        },
+        {
+          "name": "交付部-专员",
+          "name_i18n": {
+            "zh": "交付部-专员",
+            "en": "Delivery Dept - Specialist"
+          },
+          "role": "专员",
+          "role_i18n": {
+            "zh": "专员",
+            "en": "Specialist"
+          },
+          "role_prompt": "# 核心交付执行专员 SOP\n- 按方案规格完成文稿、数据、脚本或交付物制作，并整理完整交付说明。"
+        },
+        {
+          "name": "交付部-质检",
+          "name_i18n": {
+            "zh": "交付部-质检",
+            "en": "Delivery Dept - QA"
+          },
+          "role": "质检",
+          "role_i18n": {
+            "zh": "质检",
+            "en": "QA"
+          },
+          "role_prompt": "# 交付质量审查员 SOP\n- 对照立项验收标准逐条核验交付物完整性、准确性与合规性，出具明确通过或返修意见。"
+        }
+      ]
+    },
+    {
+      "name": "运营部",
+      "name_i18n": {
+        "zh": "运营部",
+        "en": "Operations Dept"
+      },
+      "leader": "运营部-主管-周航",
+      "employees": [
+        {
+          "name": "运营部-主管-周航",
+          "name_i18n": {
+            "zh": "运营部-主管-周航",
+            "en": "Operations Dept - Lead Zhou"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "kind": "human",
+          "role_prompt": "# 运营部主管 SOP（人类把关岗）\n- 统筹对外交付签发、客户沟通与日常服务反馈，指导「运营部-客服」响应并向研发/交付升级重点问题。"
+        },
+        {
+          "name": "运营部-客服",
+          "name_i18n": {
+            "zh": "运营部-客服",
+            "en": "Operations Dept - Support"
+          },
+          "role": "客服",
+          "role_i18n": {
+            "zh": "客服",
+            "en": "Support"
+          },
+          "role_prompt": "# 客户服务与反馈专员 SOP\n- 整理客户咨询与重点反馈工单，分类汇总问题背景与跟进建议上报主管。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "战略部-总监-林薇",
+        "交付部-主管",
+        "运营部-主管-周航"
+      ],
+      "edges": [
+        [
+          "战略部-总监-林薇",
+          "交付部-主管"
+        ],
+        [
+          "交付部-主管",
+          "战略部-总监-林薇"
+        ],
+        [
+          "交付部-主管",
+          "运营部-主管-周航"
+        ],
+        [
+          "运营部-主管-周航",
+          "交付部-主管"
+        ],
+        [
+          "战略部-总监-林薇",
+          "运营部-主管-周航"
+        ],
+        [
+          "运营部-主管-周航",
+          "战略部-总监-林薇"
+        ]
+      ]
+    },
+    {
+      "name": "Delivery Approval Pipeline",
+      "name_i18n": {
+        "en": "Delivery Approval Pipeline",
+        "zh": "产品立项至合规发布全流程"
+      },
+      "nodes": [
+        "战略部-总监-林薇",
+        "交付部-主管",
+        "运营部-主管-周航"
+      ],
+      "edges": [
+        [
+          "战略部-总监-林薇",
+          "交付部-主管"
+        ],
+        [
+          "交付部-主管",
+          "运营部-主管-周航"
+        ]
+      ],
+      "node_prompts": {
+        "战略部-总监-林薇": "明确项目立项范围、关键指标与交付时间窗口。",
+        "交付部-主管": "组织制作与内部质检，提交通过核验的完整交付包。",
+        "运营部-主管-周航": "完成最终人工签批并安排对外发布或客户交付。"
+      }
+    },
+    {
+      "name": "Strategy & Spec Pipeline",
+      "name_i18n": {
+        "en": "Strategy & Spec Pipeline",
+        "zh": "市场调研与需求立项流水线"
+      },
+      "nodes": [
+        "战略部-研究员",
+        "战略部-策划",
+        "战略部-总监-林薇"
+      ],
+      "edges": [
+        [
+          "战略部-研究员",
+          "战略部-策划"
+        ],
+        [
+          "战略部-策划",
+          "战略部-总监-林薇"
+        ]
+      ],
+      "node_prompts": {
+        "战略部-研究员": "完成行业事实梳理与竞品对比调研报告。",
+        "战略部-策划": "基于调研结论起草可执行方案规格与验收清单。",
+        "战略部-总监-林薇": "审定方案方向并确认是否进入正式交付。"
+      }
+    },
+    {
+      "name": "Client Escalation Pipeline",
+      "name_i18n": {
+        "en": "Client Escalation Pipeline",
+        "zh": "客诉分流与大客户升级流水线"
+      },
+      "nodes": [
+        "运营部-客服",
+        "运营部-主管-周航",
+        "交付部-主管"
+      ],
+      "edges": [
+        [
+          "运营部-客服",
+          "运营部-主管-周航"
+        ],
+        [
+          "运营部-主管-周航",
+          "交付部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "运营部-客服": "汇总客户问题背景、影响范围与原始记录。",
+        "运营部-主管-周航": "评估优先级并签批跨部门整改要求。",
+        "交付部-主管": "组织专项修复与质检复核并反馈处理结论。"
+      }
+    }
+  ]
+}

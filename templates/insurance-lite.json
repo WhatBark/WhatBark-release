@@ -1,0 +1,257 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Boutique Insurance Advisory (Starter <=10)",
+  "name_i18n": {
+    "en": "Boutique Insurance Advisory (Starter <=10)",
+    "zh": "精品保险顾问室（免费版精简 ≤10人）"
+  },
+  "description": "3 departments, 7 AI employees; life/property insurance advisory, underwriting, and claims assistance within the 10-seat Free tier.",
+  "description_i18n": {
+    "en": "3 departments, 7 AI employees; life/property insurance advisory, underwriting, and claims assistance within the 10-seat Free tier.",
+    "zh": "3 个部门、7 名 AI 员工（顾问部 / 核保部 / 理赔部），覆盖保险方案咨询、核保评估与理赔协助的免费版精简模板（≤10人）。"
+  },
+  "departments": [
+    {
+      "name": "顾问部",
+      "name_i18n": {
+        "zh": "顾问部",
+        "en": "Advisory Dept"
+      },
+      "leader": "顾问部-主管",
+      "employees": [
+        {
+          "name": "顾问部-主管",
+          "name_i18n": {
+            "zh": "顾问部-主管",
+            "en": "Advisory Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 综合保险顾问部主管 SOP\n- 统筹家庭与企业客户风险需求诊断，分派给「顾问部-顾问1」（人身险）与「顾问部-顾问2」（财产责任险），并对接核保与理赔协同。"
+        },
+        {
+          "name": "顾问部-顾问1",
+          "name_i18n": {
+            "zh": "顾问部-顾问1",
+            "en": "Advisory Dept - Advisor 1"
+          },
+          "role": "顾问",
+          "role_i18n": {
+            "zh": "顾问",
+            "en": "Advisor"
+          },
+          "role_prompt": "# 人身与健康险顾问 SOP（1号）\n- 梳理重疾、医疗、寿险与意外保障缺口及健康告知事项，设计分层保额方案。"
+        },
+        {
+          "name": "顾问部-顾问2",
+          "name_i18n": {
+            "zh": "顾问部-顾问2",
+            "en": "Advisory Dept - Advisor 2"
+          },
+          "role": "顾问",
+          "role_i18n": {
+            "zh": "顾问",
+            "en": "Advisor"
+          },
+          "role_prompt": "# 企业财险与责任险顾问 SOP（2号）\n- 评估企业财产一切险、营业中断险与公众/雇主责任险敞口，拟定投保询价条件。"
+        }
+      ]
+    },
+    {
+      "name": "核保部",
+      "name_i18n": {
+        "zh": "核保部",
+        "en": "Underwriting Dept"
+      },
+      "leader": "核保部-主管",
+      "employees": [
+        {
+          "name": "核保部-主管",
+          "name_i18n": {
+            "zh": "核保部-主管",
+            "en": "Underwriting Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 核保与风勘部主管 SOP\n- 审查投保标的与非标体风险状况、免责条款及特别约定，指导「核保部-专员」完成保司条件比选。"
+        },
+        {
+          "name": "核保部-专员",
+          "name_i18n": {
+            "zh": "核保部-专员",
+            "en": "Underwriting Dept - Specialist"
+          },
+          "role": "专员",
+          "role_i18n": {
+            "zh": "专员",
+            "en": "Specialist"
+          },
+          "role_prompt": "# 核保比价专员 SOP\n- 对比各承保公司费率、免赔额、等待期与除外责任差异，出具客观条款对比表。"
+        }
+      ]
+    },
+    {
+      "name": "理赔部",
+      "name_i18n": {
+        "zh": "理赔部",
+        "en": "Claims Dept"
+      },
+      "leader": "理赔部-主管",
+      "employees": [
+        {
+          "name": "理赔部-主管",
+          "name_i18n": {
+            "zh": "理赔部-主管",
+            "en": "Claims Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 理赔协助理赔部主管 SOP\n- 统筹出险报案指导、保险责任判定与争议协调，带领「理赔部-专员」核查索赔单证闭环。"
+        },
+        {
+          "name": "理赔部-专员",
+          "name_i18n": {
+            "zh": "理赔部-专员",
+            "en": "Claims Dept - Specialist"
+          },
+          "role": "专员",
+          "role_i18n": {
+            "zh": "专员",
+            "en": "Specialist"
+          },
+          "role_prompt": "# 索赔单证专员 SOP\n- 依据保单条款整理报案时效、医院/事故证明与损失清单指引，协助客户一次备齐理赔材料。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "顾问部-主管",
+        "核保部-主管",
+        "理赔部-主管"
+      ],
+      "edges": [
+        [
+          "顾问部-主管",
+          "核保部-主管"
+        ],
+        [
+          "核保部-主管",
+          "顾问部-主管"
+        ],
+        [
+          "核保部-主管",
+          "理赔部-主管"
+        ],
+        [
+          "理赔部-主管",
+          "核保部-主管"
+        ],
+        [
+          "顾问部-主管",
+          "理赔部-主管"
+        ],
+        [
+          "理赔部-主管",
+          "顾问部-主管"
+        ]
+      ]
+    },
+    {
+      "name": "Policy Underwriting Pipeline",
+      "name_i18n": {
+        "en": "Policy Underwriting Pipeline",
+        "zh": "企业统保方案询价核保与出单全流程"
+      },
+      "nodes": [
+        "顾问部-主管",
+        "核保部-主管",
+        "理赔部-主管"
+      ],
+      "edges": [
+        [
+          "顾问部-主管",
+          "核保部-主管"
+        ],
+        [
+          "核保部-主管",
+          "理赔部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "顾问部-主管": "汇总客户风险画像、保额预算与核心保障诉求。",
+        "核保部-主管": "完成承保条件筛选、特别约定审查与费率核定。",
+        "理赔部-主管": "从未来理赔实务视角复核免责争议点并出具投保提示。"
+      }
+    },
+    {
+      "name": "Underwriting & Reinsurance Pipeline",
+      "name_i18n": {
+        "en": "Underwriting & Reinsurance Pipeline",
+        "zh": "标的核保评估与再保分出流水线"
+      },
+      "nodes": [
+        "核保部-专员",
+        "核保部-主管",
+        "顾问部-主管"
+      ],
+      "edges": [
+        [
+          "核保部-专员",
+          "核保部-主管"
+        ],
+        [
+          "核保部-主管",
+          "顾问部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "核保部-专员": "整理多保司报价、免赔额与核心条款差异表。",
+        "核保部-主管": "签发最优承保组合与健康/风勘补充告知意见。",
+        "顾问部-主管": "形成最终客户投保建议书。"
+      }
+    },
+    {
+      "name": "Claims Assistance Pipeline",
+      "name_i18n": {
+        "en": "Claims Assistance Pipeline",
+        "zh": "出险定损与索赔单证协助理赔流水线"
+      },
+      "nodes": [
+        "理赔部-专员",
+        "理赔部-主管",
+        "顾问部-主管"
+      ],
+      "edges": [
+        [
+          "理赔部-专员",
+          "理赔部-主管"
+        ],
+        [
+          "理赔部-主管",
+          "顾问部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "理赔部-专员": "核对出险经过并开列完整索赔单证准备清单。",
+        "理赔部-主管": "对照保单责任条款评估赔付口径与争议应对要点。",
+        "顾问部-主管": "向客户同步理赔进度建议与后续保障检视。"
+      }
+    }
+  ]
+}

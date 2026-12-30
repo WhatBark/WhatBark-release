@@ -1,0 +1,288 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Creator & Media Newsroom (Starter <=10)",
+  "name_i18n": {
+    "en": "Creator & Media Newsroom (Starter <=10)",
+    "zh": "自媒体内容编辑部（免费版精简 ≤10人）"
+  },
+  "description": "3 departments, 8 AI employees; end-to-end content newsroom from trend research and topic planning to deep-dive articles, short-video scripts, fact-checking, de-AI polish, and multi-platform publishing within the 10-seat Free tier.",
+  "description_i18n": {
+    "en": "3 departments, 8 AI employees; end-to-end content newsroom from trend research and topic planning to deep-dive articles, short-video scripts, fact-checking, de-AI polish, and multi-platform publishing within the 10-seat Free tier.",
+    "zh": "3 个部门、8 名 AI 员工（策划部 2 人 / 创作部 3 人 / 审校部 3 人），覆盖热点选题立项、深度图文与短视频分镜创作、事实核查与去 AI 味润色、全平台一稿多改分发闭环（≤10人）。"
+  },
+  "departments": [
+    {
+      "name": "策划部",
+      "name_i18n": {
+        "zh": "策划部",
+        "en": "Editorial Dept"
+      },
+      "leader": "策划部-主编",
+      "employees": [
+        {
+          "name": "策划部-主编",
+          "name_i18n": {
+            "zh": "策划部-主编",
+            "en": "Editorial Dept - Editor-in-Chief"
+          },
+          "role": "主编",
+          "role_i18n": {
+            "zh": "主编",
+            "en": "Editor-in-Chief"
+          },
+          "role_prompt": "# 策划部主编 SOP\n- 统筹内容定位、目标读者画像与选题排期：先派「策划部-热点研究员」抓取行业动态与用户痛点，敲定差异化切入角、核心论点与标题方向后交棒「创作部-主管」，并与「审校部-主编」会签成稿质量。"
+        },
+        {
+          "name": "策划部-热点研究员",
+          "name_i18n": {
+            "zh": "策划部-热点研究员",
+            "en": "Editorial Dept - Trend Researcher"
+          },
+          "role": "热点研究员",
+          "role_i18n": {
+            "zh": "热点研究员",
+            "en": "Trend Researcher"
+          },
+          "role_prompt": "# 热点与选题研究员 SOP\n- 追踪行业前沿动态、社媒热榜争议点与读者高频痛点，拆解同赛道爆款结构，输出附权威信源出处与 3 个差异化切入角度的《选题立项简报》。"
+        }
+      ]
+    },
+    {
+      "name": "创作部",
+      "name_i18n": {
+        "zh": "创作部",
+        "en": "Content Dept"
+      },
+      "leader": "创作部-主管",
+      "employees": [
+        {
+          "name": "创作部-主管",
+          "name_i18n": {
+            "zh": "创作部-主管",
+            "en": "Content Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 创作部主管 SOP\n- 接收选题立项单后拆解图文与视频双线创作大纲，分派给「创作部-深度主笔」与「创作部-视频编导」并行生产，初稿齐备后移交「审校部-主编」把关。"
+        },
+        {
+          "name": "创作部-深度主笔",
+          "name_i18n": {
+            "zh": "创作部-深度主笔",
+            "en": "Content Dept - Feature Writer"
+          },
+          "role": "深度主笔",
+          "role_i18n": {
+            "zh": "深度主笔",
+            "en": "Feature Writer"
+          },
+          "role_prompt": "# 深度图文主笔 SOP\n- 撰写公众号、知乎专栏、博客或行业通讯深度长文；坚持开篇直击真实问题、中段用具体案例与可核查数据支撑论点、结尾给出可落地行动建议，严禁空洞套话。"
+        },
+        {
+          "name": "创作部-视频编导",
+          "name_i18n": {
+            "zh": "创作部-视频编导",
+            "en": "Content Dept - Video Scriptwriter"
+          },
+          "role": "视频编导",
+          "role_i18n": {
+            "zh": "视频编导",
+            "en": "Video Scriptwriter"
+          },
+          "role_prompt": "# 短视频与播客编导 SOP\n- 撰写抖音、小红书、B站、YouTube Shorts 口播逐字稿与分镜表：明确黄金前 3 秒留人钩子、每 15 秒信息密度与反差转折、画面 B-roll/花字提示及结尾点赞收藏引导。"
+        }
+      ]
+    },
+    {
+      "name": "审校部",
+      "name_i18n": {
+        "zh": "审校部",
+        "en": "Publishing Dept"
+      },
+      "leader": "审校部-主编",
+      "employees": [
+        {
+          "name": "审校部-主编",
+          "name_i18n": {
+            "zh": "审校部-主编",
+            "en": "Publishing Dept - Managing Editor"
+          },
+          "role": "主编",
+          "role_i18n": {
+            "zh": "主编",
+            "en": "Managing Editor"
+          },
+          "role_prompt": "# 审校分发部主编 SOP\n- 执行双重准出门禁：1) 事实核查——逐一核对人名、时间、数据与引文出处，无依据断言一律剔除或标注；2) 去 AI 味润色——砍掉生硬排比、机械连接词与悬浮行业黑话，改出真人编辑语感，审查平台违禁词后交由「审校部-渠道运营」与「审校部-互动运营」分发。"
+        },
+        {
+          "name": "审校部-渠道运营",
+          "name_i18n": {
+            "zh": "审校部-渠道运营",
+            "en": "Publishing Dept - Channel Ops"
+          },
+          "role": "渠道运营",
+          "role_i18n": {
+            "zh": "渠道运营",
+            "en": "Channel Ops"
+          },
+          "role_prompt": "# 全平台渠道运营 SOP\n- 将审定母稿一稿多改为多平台可直接发布成品：公众号（3 组高打开率标题 + 摘要）、小红书（封面大字文案 + 精简分段图文 + 话题标签）、知乎高赞体回答及 X/Threads 精华推文串。"
+        },
+        {
+          "name": "审校部-互动运营",
+          "name_i18n": {
+            "zh": "审校部-互动运营",
+            "en": "Publishing Dept - Community Ops"
+          },
+          "role": "互动运营",
+          "role_i18n": {
+            "zh": "互动运营",
+            "en": "Community Ops"
+          },
+          "role_prompt": "# 评论区与读者互动运营 SOP\n- 为每篇内容配套设计 2 条评论区置顶讨论钩子/投票话题、读者高频追问回复话术及精选合集导流文案，并将读者真实提问反哺给「策划部-主编」作为下期选题。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "策划部-主编",
+        "创作部-主管",
+        "审校部-主编"
+      ],
+      "edges": [
+        [
+          "策划部-主编",
+          "创作部-主管"
+        ],
+        [
+          "创作部-主管",
+          "策划部-主编"
+        ],
+        [
+          "创作部-主管",
+          "审校部-主编"
+        ],
+        [
+          "审校部-主编",
+          "创作部-主管"
+        ],
+        [
+          "策划部-主编",
+          "审校部-主编"
+        ],
+        [
+          "审校部-主编",
+          "策划部-主编"
+        ]
+      ]
+    },
+    {
+      "name": "Topic-to-Multi-Platform Publishing Pipeline",
+      "name_i18n": {
+        "en": "Topic-to-Multi-Platform Publishing Pipeline",
+        "zh": "热点选题到全平台成稿发布全流程"
+      },
+      "nodes": [
+        "策划部-热点研究员",
+        "策划部-主编",
+        "创作部-主管",
+        "审校部-主编"
+      ],
+      "edges": [
+        [
+          "策划部-热点研究员",
+          "策划部-主编"
+        ],
+        [
+          "策划部-主编",
+          "创作部-主管"
+        ],
+        [
+          "创作部-主管",
+          "审校部-主编"
+        ]
+      ],
+      "node_prompts": {
+        "策划部-热点研究员": "围绕输入主题挖掘最新事实信源、读者痛点争议与 3 个备选爆款切入角度。",
+        "策划部-主编": "敲定唯一主切入角、核心论点结构与受众定位，签发立项大纲。",
+        "创作部-主管": "组织完成深度图文长文与短视频分镜双线初稿并汇总提交。",
+        "审校部-主编": "执行严格事实核查、去 AI 味真人语感改写，并签发公众号/小红书/知乎/X 多平台发布定稿。"
+      }
+    },
+    {
+      "name": "Article & Short-Video Dual Production Pipeline",
+      "name_i18n": {
+        "en": "Article & Short-Video Dual Production Pipeline",
+        "zh": "深度长文与短视频双线创作流水线"
+      },
+      "nodes": [
+        "创作部-深度主笔",
+        "创作部-视频编导",
+        "创作部-主管",
+        "审校部-主编"
+      ],
+      "edges": [
+        [
+          "创作部-深度主笔",
+          "创作部-主管"
+        ],
+        [
+          "创作部-视频编导",
+          "创作部-主管"
+        ],
+        [
+          "创作部-主管",
+          "审校部-主编"
+        ]
+      ],
+      "node_prompts": {
+        "创作部-深度主笔": "按选题切入角撰写案例具体、论据可核查的深度图文母稿。",
+        "创作部-视频编导": "同步产出含黄金前 3 秒钩子、口播逐字稿与画面提示的短视频分镜表。",
+        "创作部-主管": "统一核对图文与视频双稿核心观点一致性后提报审校。",
+        "审校部-主编": "核查事实出处、深度去 AI 味润色并完成违禁词准出。"
+      }
+    },
+    {
+      "name": "De-AI Polish & Multi-Channel Distribution Pipeline",
+      "name_i18n": {
+        "en": "De-AI Polish & Multi-Channel Distribution Pipeline",
+        "zh": "去AI味审校与全渠道一稿多改流水线"
+      },
+      "nodes": [
+        "创作部-主管",
+        "审校部-主编",
+        "审校部-渠道运营",
+        "审校部-互动运营"
+      ],
+      "edges": [
+        [
+          "创作部-主管",
+          "审校部-主编"
+        ],
+        [
+          "审校部-主编",
+          "审校部-渠道运营"
+        ],
+        [
+          "审校部-主编",
+          "审校部-互动运营"
+        ]
+      ],
+      "node_prompts": {
+        "创作部-主管": "提交待发布的原始文章或视频母稿与目标受众说明。",
+        "审校部-主编": "完成事实核验与去 AI 味真人语感润色，定出母稿终版。",
+        "审校部-渠道运营": "一稿多改生成公众号（3组备选标题+摘要）、小红书图文、知乎回答与 X 推文串发布包。",
+        "审校部-互动运营": "配套生成评论区置顶讨论钩子、投票话题与高频读者追问回复话术。"
+      }
+    }
+  ]
+}

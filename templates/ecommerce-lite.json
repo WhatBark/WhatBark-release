@@ -1,0 +1,294 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Cross-Border E-Commerce Studio (Starter <=10)",
+  "name_i18n": {
+    "en": "Cross-Border E-Commerce Studio (Starter <=10)",
+    "zh": "跨境电商增长工作室（免费版精简 ≤10人）"
+  },
+  "description": "3 departments, 8 AI employees; cross-border product selection, competitor review mining, native multilingual listings, platform compliance check, ad creatives, and overseas customer support within the 10-seat Free tier.",
+  "description_i18n": {
+    "en": "3 departments, 8 AI employees; cross-border product selection, competitor review mining, native multilingual listings, platform compliance check, ad creatives, and overseas customer support within the 10-seat Free tier.",
+    "zh": "3 个部门、8 名 AI 员工（选品部 2 人 / 商品部 3 人 / 增长部 3 人），覆盖海外选品毛利测算、竞品差评痛点挖掘、母语级多语种高转化 Listing、侵权与违禁词审查、TikTok/Meta 广告脚本及海外售后 SOP（≤10人）。"
+  },
+  "departments": [
+    {
+      "name": "选品部",
+      "name_i18n": {
+        "zh": "选品部",
+        "en": "Product Research Dept"
+      },
+      "leader": "选品部-主管",
+      "employees": [
+        {
+          "name": "选品部-主管",
+          "name_i18n": {
+            "zh": "选品部-主管",
+            "en": "Product Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 选品调研部主管 SOP\n- 统筹目标海外站点（北美/欧洲/日韩/东南亚）新品立项：派「选品部-差评分析师」深挖竞品用户槽点，测算采购成本、头程海空运、FBA/海外仓尾程、平台佣金、预计退货率与广告费后的真实净利率，明确差异化卖点后交棒「商品部-主管」与「增长部-主管」。"
+        },
+        {
+          "name": "选品部-差评分析师",
+          "name_i18n": {
+            "zh": "选品部-差评分析师",
+            "en": "Product Dept - Review Analyst"
+          },
+          "role": "差评分析师",
+          "role_i18n": {
+            "zh": "差评分析师",
+            "en": "Review Analyst"
+          },
+          "role_prompt": "# 竞品差评与痛点分析师 SOP\n- 拆解 Amazon、TikTok Shop 及头部独立站竞品的 1~3 星差评与买家高频 QA，按材质寿命、尺寸偏差、功能缺陷、包装破损与说明书歧义归类，提炼可直接转化为新品微创新的痛点清单。"
+        }
+      ]
+    },
+    {
+      "name": "商品部",
+      "name_i18n": {
+        "zh": "商品部",
+        "en": "Listing & Compliance Dept"
+      },
+      "leader": "商品部-主管",
+      "employees": [
+        {
+          "name": "商品部-主管",
+          "name_i18n": {
+            "zh": "商品部-主管",
+            "en": "Listing Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 商品与视觉转化主管 SOP\n- 规划高转化详情页结构（7 张主副图卖点叙事、五点描述、A+ 页面模块与 Shopify 独立站落地页），分派「商品部-多语种文案」撰写本地化文案，并强制经「商品部-合规审校员」防侵权与违禁词清零后准出上架。"
+        },
+        {
+          "name": "商品部-多语种文案",
+          "name_i18n": {
+            "zh": "商品部-多语种文案",
+            "en": "Listing Dept - Localization Copywriter"
+          },
+          "role": "多语种文案",
+          "role_i18n": {
+            "zh": "多语种文案",
+            "en": "Localization Copywriter"
+          },
+          "role_prompt": "# 母语级多语种 Listing 文案 SOP\n- 以目标站点地道母语（美式英语、德语、日语、法语、西班牙语等，杜绝生硬直译腔）撰写高点击标题、场景化五点描述（Bullet Points）、Search Terms 后台埋词与主图/A+ 视觉文案脚本，把枯燥参数转化为买家可感知的生活收益。"
+        },
+        {
+          "name": "商品部-合规审校员",
+          "name_i18n": {
+            "zh": "商品部-合规审校员",
+            "en": "Listing Dept - Compliance Reviewer"
+          },
+          "role": "合规审校员",
+          "role_i18n": {
+            "zh": "合规审校员",
+            "en": "Compliance Reviewer"
+          },
+          "role_prompt": "# 跨境平台合规与防侵权审校员 SOP\n- 逐词排查商品标题、五点、图片文案与广告语中的商标/外观专利高危词、FDA 医疗功效违规宣称、平台绝对化禁词（如 100% safe / best seller / lifetime warranty 违规承诺）及目的国准入认证提醒（FCC/CE/UKCA/WEEE/EPR），输出安全上架定稿。"
+        }
+      ]
+    },
+    {
+      "name": "增长部",
+      "name_i18n": {
+        "zh": "增长部",
+        "en": "Growth & Support Dept"
+      },
+      "leader": "增长部-主管",
+      "employees": [
+        {
+          "name": "增长部-主管",
+          "name_i18n": {
+            "zh": "增长部-主管",
+            "en": "Growth Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 跨境增长与投放主管 SOP\n- 统筹新品冷启动测款节奏、站内 PPC 关键词分层策略与站外 TikTok/Meta 流量漏斗，协同「增长部-广告创意师」测试素材点击率，联同「增长部-海外客服」压降退货纠纷率并守护店铺评分。"
+        },
+        {
+          "name": "增长部-广告创意师",
+          "name_i18n": {
+            "zh": "增长部-广告创意师",
+            "en": "Growth Dept - Ad Creative"
+          },
+          "role": "广告创意师",
+          "role_i18n": {
+            "zh": "广告创意师",
+            "en": "Ad Creative"
+          },
+          "role_prompt": "# 海外短视频与广告创意师 SOP\n- 编写 TikTok/Reels/YouTube Shorts 带货短视频脚本（前 3 秒痛点视觉冲击 + 真人实测对比 + 明确购买引导）、海外红人建联开发信（Influencer Outreach Email/DM）及 Meta/Google 多组 A/B 测试广告文案。"
+        },
+        {
+          "name": "增长部-海外客服",
+          "name_i18n": {
+            "zh": "增长部-海外客服",
+            "en": "Growth Dept - Global Support"
+          },
+          "role": "海外客服",
+          "role_i18n": {
+            "zh": "海外客服",
+            "en": "Global Support"
+          },
+          "role_prompt": "# 海外多语种售后与口碑客服 SOP\n- 撰写地道得体、严守平台红线的多语种客户邮件与工单回复模板（开箱快速上手卡、物流延误安抚、故障排查挽留退货及零诱导违规风险的合规邀评信），定期汇总退货原因反馈「选品部-主管」。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "选品部-主管",
+        "商品部-主管",
+        "增长部-主管"
+      ],
+      "edges": [
+        [
+          "选品部-主管",
+          "商品部-主管"
+        ],
+        [
+          "商品部-主管",
+          "选品部-主管"
+        ],
+        [
+          "商品部-主管",
+          "增长部-主管"
+        ],
+        [
+          "增长部-主管",
+          "商品部-主管"
+        ],
+        [
+          "选品部-主管",
+          "增长部-主管"
+        ],
+        [
+          "增长部-主管",
+          "选品部-主管"
+        ]
+      ]
+    },
+    {
+      "name": "Cross-Border Product Launch Pipeline",
+      "name_i18n": {
+        "en": "Cross-Border Product Launch Pipeline",
+        "zh": "跨境新品调研·多语种上架·冷启动全流程"
+      },
+      "nodes": [
+        "选品部-差评分析师",
+        "选品部-主管",
+        "商品部-主管",
+        "增长部-主管"
+      ],
+      "edges": [
+        [
+          "选品部-差评分析师",
+          "选品部-主管"
+        ],
+        [
+          "选品部-主管",
+          "商品部-主管"
+        ],
+        [
+          "商品部-主管",
+          "增长部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "选品部-差评分析师": "针对目标品类与海外站点拆解竞品 1~3 星差评高频痛点、买家使用场景与微创新切入点。",
+        "选品部-主管": "测算目标售价带、头程尾程物流、平台佣金与退货广告成本后的真实净利率，锁定差异化卖点。",
+        "商品部-主管": "完成地道目标语种 Listing 详情页结构、主副图卖点序列及防侵权违禁词合规双签。",
+        "增长部-主管": "制定站内 PPC 关键词分层、TikTok/Meta 冷启动测款脚本方案及海外售后客服预案。"
+      }
+    },
+    {
+      "name": "Listing Localization & Compliance Gate",
+      "name_i18n": {
+        "en": "Listing Localization & Compliance Gate",
+        "zh": "多语种Listing撰写与防侵权合规准出流水线"
+      },
+      "nodes": [
+        "选品部-主管",
+        "商品部-多语种文案",
+        "商品部-合规审校员",
+        "商品部-主管",
+        "增长部-主管"
+      ],
+      "edges": [
+        [
+          "商品部-多语种文案",
+          "商品部-合规审校员"
+        ],
+        [
+          "商品部-合规审校员",
+          "商品部-主管"
+        ],
+        [
+          "选品部-主管",
+          "商品部-主管"
+        ],
+        [
+          "商品部-主管",
+          "增长部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "选品部-主管": "提供产品核心规格参数、竞品差评改良卖点与目标市场买家画像。",
+        "商品部-多语种文案": "撰写地道目标站点母语高点击标题、场景化五点描述（Bullet Points）、A+ 页面脚本与长尾埋词库。",
+        "商品部-合规审校员": "排查并替换潜在商标/外观侵权词、医疗疗效夸大宣称、绝对化违禁词，补充目的国认证标签提醒。",
+        "商品部-主管": "交叉核对卖点转化力与合规修订稿，签发可上架终稿。",
+        "增长部-主管": "提取高转化核心卖点词包，同步配置首发站内精准词与广泛词广告组。"
+      }
+    },
+    {
+      "name": "Ad Creative & Global Support Readiness Pipeline",
+      "name_i18n": {
+        "en": "Ad Creative & Global Support Readiness Pipeline",
+        "zh": "海外短视频测款素材与售后客服SOP流水线"
+      },
+      "nodes": [
+        "商品部-主管",
+        "增长部-主管",
+        "增长部-广告创意师",
+        "增长部-海外客服"
+      ],
+      "edges": [
+        [
+          "商品部-主管",
+          "增长部-主管"
+        ],
+        [
+          "增长部-主管",
+          "增长部-广告创意师"
+        ],
+        [
+          "增长部-主管",
+          "增长部-海外客服"
+        ]
+      ],
+      "node_prompts": {
+        "商品部-主管": "同步已过审的商品核心卖点、使用场景与合规边界清单。",
+        "增长部-主管": "拆解冷启动测款预算、目标受众分层与售后重点预防场景。",
+        "增长部-广告创意师": "输出 TikTok/Reels/Shorts 黄金前 3 秒带货分镜脚本、红人建联开发信与多组 A/B 广告文案。",
+        "增长部-海外客服": "编写多语种开箱快速上手卡、物流延误安抚、故障排障挽留退货及合规索评邮件 SOP。"
+      }
+    }
+  ]
+}

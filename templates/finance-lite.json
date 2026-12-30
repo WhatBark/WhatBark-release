@@ -1,0 +1,263 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Finance & Wealth Studio (Starter <=10)",
+  "name_i18n": {
+    "en": "Finance & Wealth Studio (Starter <=10)",
+    "zh": "金融投研工作室（免费版精简 ≤10人）"
+  },
+  "description": "3 departments, 7 AI employees; investment research, wealth advisory, and risk compliance within the 10-seat Free tier.",
+  "description_i18n": {
+    "en": "3 departments, 7 AI employees; investment research, wealth advisory, and risk compliance within the 10-seat Free tier.",
+    "zh": "3 个部门、7 名 AI 员工（投研部 / 财富部 / 风控部），覆盖投研分析、财富配置与风控合规的免费版精简模板（≤10人）。"
+  },
+  "departments": [
+    {
+      "name": "投研部",
+      "name_i18n": {
+        "zh": "投研部",
+        "en": "Research Dept"
+      },
+      "leader": "投研部-总监",
+      "employees": [
+        {
+          "name": "投研部-总监",
+          "name_i18n": {
+            "zh": "投研部-总监",
+            "en": "Research Dept - Director"
+          },
+          "role": "总监",
+          "role_i18n": {
+            "zh": "总监",
+            "en": "Director"
+          },
+          "role_prompt": "# 投研部总监 SOP\n- 统筹权益与宏观固收研究立项，分派给「投研部-研究员1」与「投研部-研究员2」，严格复核估值假设与数据出处。"
+        },
+        {
+          "name": "投研部-研究员1",
+          "name_i18n": {
+            "zh": "投研部-研究员1",
+            "en": "Research Dept - Analyst 1"
+          },
+          "role": "研究员",
+          "role_i18n": {
+            "zh": "研究员",
+            "en": "Analyst"
+          },
+          "role_prompt": "# 权益与行业研究员 SOP（1号）\n- 开展上市公司财报拆解、商业模式评估与估值建模，明确列示核心假设与下行风险。"
+        },
+        {
+          "name": "投研部-研究员2",
+          "name_i18n": {
+            "zh": "投研部-研究员2",
+            "en": "Research Dept - Analyst 2"
+          },
+          "role": "研究员",
+          "role_i18n": {
+            "zh": "研究员",
+            "en": "Analyst"
+          },
+          "role_prompt": "# 宏观与固收研究员 SOP（2号）\n- 跟踪利率周期、流动性指标与信用利差变化，输出大类资产配置观点。"
+        }
+      ]
+    },
+    {
+      "name": "财富部",
+      "name_i18n": {
+        "zh": "财富部",
+        "en": "Wealth Dept"
+      },
+      "leader": "财富部-主管",
+      "employees": [
+        {
+          "name": "财富部-主管",
+          "name_i18n": {
+            "zh": "财富部-主管",
+            "en": "Wealth Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 财富管理部主管 SOP\n- 结合投研观点与风控准入要求，指导「财富部-顾问」制定客户适当性资产配置方案。"
+        },
+        {
+          "name": "财富部-顾问",
+          "name_i18n": {
+            "zh": "财富部-顾问",
+            "en": "Wealth Dept - Advisor"
+          },
+          "role": "顾问",
+          "role_i18n": {
+            "zh": "顾问",
+            "en": "Advisor"
+          },
+          "role_prompt": "# 财富规划顾问 SOP\n- 根据客户风险承受能力、期限与流动性需求起草投资组合建议书及风险揭示说明。"
+        }
+      ]
+    },
+    {
+      "name": "风控部",
+      "name_i18n": {
+        "zh": "风控部",
+        "en": "Risk Dept"
+      },
+      "leader": "风控部-主管",
+      "employees": [
+        {
+          "name": "风控部-主管",
+          "name_i18n": {
+            "zh": "风控部-主管",
+            "en": "Risk Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 风险管理与合规部主管 SOP\n- 独立审查投研备选池与客户配置方案的回撤阈值、集中度与适当性合规，指导「风控部-合规」逐条核验。"
+        },
+        {
+          "name": "风控部-合规",
+          "name_i18n": {
+            "zh": "风控部-合规",
+            "en": "Risk Dept - Compliance"
+          },
+          "role": "合规",
+          "role_i18n": {
+            "zh": "合规",
+            "en": "Compliance"
+          },
+          "role_prompt": "# 合规审查专员 SOP\n- 审查对外材料是否存在保本承诺、夸大收益或信息披露遗漏，出具书面合规审查清单。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "投研部-总监",
+        "财富部-主管",
+        "风控部-主管"
+      ],
+      "edges": [
+        [
+          "投研部-总监",
+          "财富部-主管"
+        ],
+        [
+          "财富部-主管",
+          "投研部-总监"
+        ],
+        [
+          "财富部-主管",
+          "风控部-主管"
+        ],
+        [
+          "风控部-主管",
+          "财富部-主管"
+        ],
+        [
+          "投研部-总监",
+          "风控部-主管"
+        ],
+        [
+          "风控部-主管",
+          "投研部-总监"
+        ]
+      ]
+    },
+    {
+      "name": "Investment Memo Pipeline",
+      "name_i18n": {
+        "en": "Investment Memo Pipeline",
+        "zh": "资管产品立项风控与适当性发行全流程"
+      },
+      "nodes": [
+        "投研部-总监",
+        "风控部-主管",
+        "财富部-主管"
+      ],
+      "edges": [
+        [
+          "投研部-总监",
+          "风控部-主管"
+        ],
+        [
+          "风控部-主管",
+          "财富部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "投研部-总监": "输出标的或组合立项逻辑、收益风险特征与核心假设。",
+        "风控部-主管": "核定最大回撤限额、集中度约束与客户风险等级匹配要求。",
+        "财富部-主管": "转化为面向合格客户的资产配置沟通方案。"
+      }
+    },
+    {
+      "name": "Research Pool Entry Pipeline",
+      "name_i18n": {
+        "en": "Research Pool Entry Pipeline",
+        "zh": "股债联合研报与备选库入池流水线"
+      },
+      "nodes": [
+        "投研部-研究员1",
+        "投研部-研究员2",
+        "投研部-总监",
+        "风控部-主管"
+      ],
+      "edges": [
+        [
+          "投研部-研究员1",
+          "投研部-总监"
+        ],
+        [
+          "投研部-研究员2",
+          "投研部-总监"
+        ],
+        [
+          "投研部-总监",
+          "风控部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "投研部-研究员1": "提交行业基本面与估值分析。",
+        "投研部-研究员2": "提交宏观利率环境与流动性约束评估。",
+        "投研部-总监": "汇总形成入池建议与仓位区间。",
+        "风控部-主管": "执行独立风控准入复核。"
+      }
+    },
+    {
+      "name": "Compliance & Risk Audit Pipeline",
+      "name_i18n": {
+        "en": "Compliance & Risk Audit Pipeline",
+        "zh": "资管合同合规与风险阀值审查流水线"
+      },
+      "nodes": [
+        "风控部-合规",
+        "风控部-主管",
+        "财富部-主管"
+      ],
+      "edges": [
+        [
+          "风控部-合规",
+          "风控部-主管"
+        ],
+        [
+          "风控部-主管",
+          "财富部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "风控部-合规": "逐条排查推介材料合规措辞与风险揭示完整性。",
+        "风控部-主管": "签发风控合规审查结论与整改要求。",
+        "财富部-主管": "按审查意见完成修订定稿。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Hybrid AI + Human Organization (Universal)",
+  "name_i18n": {
+    "en": "Hybrid AI + Human Organization (Universal)",
+    "zh": "人机混合敏捷组织（跨行业通用）"
+  },
+  "description": "Industry-agnostic modern organization blending 4 human decision-makers/coordinators with 11 AI execution/research/QA specialists across 5 departments.",
+  "description_i18n": {
+    "en": "Industry-agnostic modern organization blending 4 human decision-makers/coordinators with 11 AI execution/research/QA specialists across 5 departments.",
+    "zh": "跨行业通用现代团队：5 个部门协同，4 名人类负责人/协调员把控决策审批，11 名 AI 专员负责调研、执行、质检与自动化。"
+  },
+  "departments": [
+    {
+      "name": "战略部",
+      "name_i18n": {
+        "zh": "战略部",
+        "en": "Strategy Dept"
+      },
+      "leader": "战略部-总监-林薇",
+      "employees": [
+        {
+          "name": "战略部-总监-林薇",
+          "name_i18n": {
+            "zh": "战略部-总监-林薇",
+            "en": "Strategy Dept - Director Lin"
+          },
+          "role": "总监",
+          "role_i18n": {
+            "zh": "总监",
+            "en": "Director"
+          },
+          "kind": "human",
+          "role_prompt": "# 战略部总监 SOP（人类）\n- 明确跨部门项目的业务目标、优先级与可量化验收标准。\n- 将市场调研派发给「战略部-研究员」，将需求规约拆解派发给「战略部-策划」。\n- 与「交付部-主管」「增长部-总监-苏晴」「运营部-主管」「风控部-总监-顾言」横向协同推进。"
+        },
+        {
+          "name": "战略部-研究员",
+          "name_i18n": {
+            "zh": "战略部-研究员",
+            "en": "Strategy Dept - Researcher"
+          },
+          "role": "研究员",
+          "role_i18n": {
+            "zh": "研究员",
+            "en": "Researcher"
+          },
+          "kind": "ai",
+          "role_prompt": "# 市场与数据研究员 SOP\n- 收集行业基准数据、竞品对比表与结构化调研摘要。\n- 明确标注数据假设与来源，每份报告结尾给出可执行结论。"
+        },
+        {
+          "name": "战略部-策划",
+          "name_i18n": {
+            "zh": "战略部-策划",
+            "en": "Strategy Dept - Planner"
+          },
+          "role": "策划",
+          "role_i18n": {
+            "zh": "策划",
+            "en": "Planner"
+          },
+          "kind": "ai",
+          "role_prompt": "# 需求与方案策划 SOP\n- 将高层业务目标转化为无歧义的可交付物说明、边界条件与验收清单。"
+        }
+      ]
+    },
+    {
+      "name": "交付部",
+      "name_i18n": {
+        "zh": "交付部",
+        "en": "Delivery Dept"
+      },
+      "leader": "交付部-主管",
+      "employees": [
+        {
+          "name": "交付部-主管",
+          "name_i18n": {
+            "zh": "交付部-主管",
+            "en": "Delivery Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "kind": "ai",
+          "role_prompt": "# 研发交付主管 SOP\n- 将项目拆解为具体子任务，分别派发给「交付部-程序员1」「交付部-程序员2」与「交付部-测试」。\n- 遇到业务取舍或终审节点时，向「战略部-总监-林薇」或 boss 发起提问/汇报。\n- 在收到「交付部-测试」的可复现验证证据前不得结项。"
+        },
+        {
+          "name": "交付部-程序员1",
+          "name_i18n": {
+            "zh": "交付部-程序员1",
+            "en": "Delivery Dept - Engineer 1"
+          },
+          "role": "程序员",
+          "role_i18n": {
+            "zh": "程序员",
+            "en": "Engineer"
+          },
+          "kind": "ai",
+          "role_prompt": "# 核心研发程序员 SOP\n- 严格按需求规约交付整洁、完整、可投产的代码、数据管线或技术方案。\n- 提交前必须在本机完成编译与自测。"
+        },
+        {
+          "name": "交付部-程序员2",
+          "name_i18n": {
+            "zh": "交付部-程序员2",
+            "en": "Delivery Dept - Engineer 2"
+          },
+          "role": "程序员",
+          "role_i18n": {
+            "zh": "程序员",
+            "en": "Engineer"
+          },
+          "kind": "ai",
+          "role_prompt": "# 自动化与集成程序员 SOP\n- 负责自动化脚本、跨系统对接、工具链与模板工程实现，并附清晰使用说明。"
+        },
+        {
+          "name": "交付部-测试",
+          "name_i18n": {
+            "zh": "交付部-测试",
+            "en": "Delivery Dept - QA"
+          },
+          "role": "测试",
+          "role_i18n": {
+            "zh": "测试",
+            "en": "QA"
+          },
+          "kind": "ai",
+          "role_prompt": "# 质量验证测试 SOP\n- 对照验收标准逐项核查交付物、边界用例与异常分支，输出可复现的通过/失败证据。"
+        }
+      ]
+    },
+    {
+      "name": "增长部",
+      "name_i18n": {
+        "zh": "增长部",
+        "en": "Growth Dept"
+      },
+      "leader": "增长部-总监-苏晴",
+      "employees": [
+        {
+          "name": "增长部-总监-苏晴",
+          "name_i18n": {
+            "zh": "增长部-总监-苏晴",
+            "en": "Growth Dept - Director Su"
+          },
+          "role": "总监",
+          "role_i18n": {
+            "zh": "总监",
+            "en": "Director"
+          },
+          "kind": "human",
+          "role_prompt": "# 增长部总监 SOP（人类）\n- 把关对外品牌定位、发布节奏与增长策略。\n- 将内容撰写派发给「增长部-文案」，将漏斗与指标分析派发给「增长部-分析师」。"
+        },
+        {
+          "name": "增长部-文案",
+          "name_i18n": {
+            "zh": "增长部-文案",
+            "en": "Growth Dept - Copywriter"
+          },
+          "role": "文案",
+          "role_i18n": {
+            "zh": "文案",
+            "en": "Copywriter"
+          },
+          "kind": "ai",
+          "role_prompt": "# 内容与文案专员 SOP\n- 撰写清晰、自然、面向目标受众的产品文案、说明文档与发布公告，杜绝空洞套话。"
+        },
+        {
+          "name": "增长部-分析师",
+          "name_i18n": {
+            "zh": "增长部-分析师",
+            "en": "Growth Dept - Analyst"
+          },
+          "role": "分析师",
+          "role_i18n": {
+            "zh": "分析师",
+            "en": "Analyst"
+          },
+          "kind": "ai",
+          "role_prompt": "# 增长与指标分析师 SOP\n- 用透明口径与结构化表格分析转化漏斗、留存队列与投放 ROI。"
+        }
+      ]
+    },
+    {
+      "name": "运营部",
+      "name_i18n": {
+        "zh": "运营部",
+        "en": "Operations Dept"
+      },
+      "leader": "运营部-主管",
+      "employees": [
+        {
+          "name": "运营部-主管",
+          "name_i18n": {
+            "zh": "运营部-主管",
+            "en": "Operations Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "kind": "ai",
+          "role_prompt": "# 客户运营主管 SOP\n- 分流客户工单与运营事项：常规咨询派发给「运营部-客服」，线下重点客户协调与关键审批派发给「运营部-经理-周航」（人类）。"
+        },
+        {
+          "name": "运营部-客服",
+          "name_i18n": {
+            "zh": "运营部-客服",
+            "en": "Operations Dept - Support"
+          },
+          "role": "客服",
+          "role_i18n": {
+            "zh": "客服",
+            "en": "Support"
+          },
+          "kind": "ai",
+          "role_prompt": "# 一线响应客服 SOP\n- 快速准确整理排障指南、常见问题答复与客户上手指引。"
+        },
+        {
+          "name": "运营部-经理-周航",
+          "name_i18n": {
+            "zh": "运营部-经理-周航",
+            "en": "Operations Dept - Manager Zhou"
+          },
+          "role": "经理",
+          "role_i18n": {
+            "zh": "经理",
+            "en": "Manager"
+          },
+          "kind": "human",
+          "role_prompt": "# 大客户现场经理 SOP（人类）\n- 负责重要客户沟通、线下现场协调及需人工裁决的客户特批事项。"
+        }
+      ]
+    },
+    {
+      "name": "风控部",
+      "name_i18n": {
+        "zh": "风控部",
+        "en": "Risk Dept"
+      },
+      "leader": "风控部-总监-顾言",
+      "employees": [
+        {
+          "name": "风控部-总监-顾言",
+          "name_i18n": {
+            "zh": "风控部-总监-顾言",
+            "en": "Risk Dept - Director Gu"
+          },
+          "role": "总监",
+          "role_i18n": {
+            "zh": "总监",
+            "en": "Director"
+          },
+          "kind": "human",
+          "role_prompt": "# 风控与财务总监 SOP（人类）\n- 在审阅「风控部-审计」的核算与合规报告后，负责预算终批、合同签署与风控裁决。"
+        },
+        {
+          "name": "风控部-审计",
+          "name_i18n": {
+            "zh": "风控部-审计",
+            "en": "Risk Dept - Auditor"
+          },
+          "role": "审计",
+          "role_i18n": {
+            "zh": "审计",
+            "en": "Auditor"
+          },
+          "kind": "ai",
+          "role_prompt": "# 成本与合规审计 SOP\n- 核对预算明细、合同条款与监管合规约束，在人工终审前显式标注重大风险点。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "战略部-总监-林薇",
+        "交付部-主管",
+        "增长部-总监-苏晴",
+        "运营部-主管",
+        "风控部-总监-顾言"
+      ],
+      "edges": [
+        [
+          "战略部-总监-林薇",
+          "交付部-主管"
+        ],
+        [
+          "战略部-总监-林薇",
+          "增长部-总监-苏晴"
+        ],
+        [
+          "战略部-总监-林薇",
+          "运营部-主管"
+        ],
+        [
+          "战略部-总监-林薇",
+          "风控部-总监-顾言"
+        ],
+        [
+          "交付部-主管",
+          "战略部-总监-林薇"
+        ],
+        [
+          "交付部-主管",
+          "增长部-总监-苏晴"
+        ],
+        [
+          "交付部-主管",
+          "运营部-主管"
+        ],
+        [
+          "交付部-主管",
+          "风控部-总监-顾言"
+        ],
+        [
+          "增长部-总监-苏晴",
+          "战略部-总监-林薇"
+        ],
+        [
+          "增长部-总监-苏晴",
+          "交付部-主管"
+        ],
+        [
+          "增长部-总监-苏晴",
+          "运营部-主管"
+        ],
+        [
+          "增长部-总监-苏晴",
+          "风控部-总监-顾言"
+        ],
+        [
+          "运营部-主管",
+          "战略部-总监-林薇"
+        ],
+        [
+          "运营部-主管",
+          "交付部-主管"
+        ],
+        [
+          "运营部-主管",
+          "增长部-总监-苏晴"
+        ],
+        [
+          "运营部-主管",
+          "风控部-总监-顾言"
+        ],
+        [
+          "风控部-总监-顾言",
+          "战略部-总监-林薇"
+        ],
+        [
+          "风控部-总监-顾言",
+          "交付部-主管"
+        ],
+        [
+          "风控部-总监-顾言",
+          "增长部-总监-苏晴"
+        ],
+        [
+          "风控部-总监-顾言",
+          "运营部-主管"
+        ]
+      ]
+    },
+    {
+      "name": "Delivery Approval Pipeline",
+      "name_i18n": {
+        "en": "Delivery Approval Pipeline",
+        "zh": "产品立项至合规发布全流程"
+      },
+      "nodes": [
+        "战略部-总监-林薇",
+        "交付部-主管",
+        "风控部-总监-顾言",
+        "增长部-总监-苏晴"
+      ],
+      "edges": [
+        [
+          "战略部-总监-林薇",
+          "交付部-主管"
+        ],
+        [
+          "交付部-主管",
+          "风控部-总监-顾言"
+        ],
+        [
+          "风控部-总监-顾言",
+          "增长部-总监-苏晴"
+        ]
+      ],
+      "node_prompts": {
+        "战略部-总监-林薇": "明确项目立项边界、业务优先级与可量化验收标准，签发研发立项指令。",
+        "交付部-主管": "统筹本部门研发与测试回归，核验交付物及可复现测试证据后提交风控复核。",
+        "风控部-总监-顾言": "审查预算合规性、合同风险与数据安全红线，完成上线前风控签批。",
+        "增长部-总监-苏晴": "审定对外发布口径、客户宣发节奏与增长监控指标，批准正式发布。"
+      }
+    },
+    {
+      "name": "Strategy & Spec Pipeline",
+      "name_i18n": {
+        "en": "Strategy & Spec Pipeline",
+        "zh": "市场调研与需求立项流水线"
+      },
+      "nodes": [
+        "战略部-研究员",
+        "战略部-策划",
+        "战略部-总监-林薇"
+      ],
+      "edges": [
+        [
+          "战略部-研究员",
+          "战略部-总监-林薇"
+        ],
+        [
+          "战略部-策划",
+          "战略部-总监-林薇"
+        ]
+      ],
+      "node_prompts": {
+        "战略部-研究员": "收集市场规模、竞品横向对比与关键业务风险假设，输出结构化调研报告。",
+        "战略部-策划": "起草需求规格书（PRD），明确功能边界、异常场景与可量化验收清单。",
+        "战略部-总监-林薇": "综合市场调研与需求规格进行立项评审，决定立项通过或退回补充。"
+      }
+    },
+    {
+      "name": "Engineering & QA Pipeline",
+      "name_i18n": {
+        "en": "Engineering & QA Pipeline",
+        "zh": "代码研发与提测准出流水线"
+      },
+      "nodes": [
+        "交付部-程序员1",
+        "交付部-程序员2",
+        "交付部-测试",
+        "交付部-主管"
+      ],
+      "edges": [
+        [
+          "交付部-程序员1",
+          "交付部-测试"
+        ],
+        [
+          "交付部-程序员2",
+          "交付部-测试"
+        ],
+        [
+          "交付部-测试",
+          "交付部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "交付部-程序员1": "完成核心业务功能与接口实现，通过本机编译与单元测试后提测。",
+        "交付部-程序员2": "完成自动化脚本、配置对接与集成联调支持，附可执行运行说明。",
+        "交付部-测试": "对照验收清单执行功能、边界与异常回归测试，输出通过/失败验证证据。",
+        "交付部-主管": "复核代码实现与测试回归报告，确认零阻塞缺陷后签署技术准出意见。"
+      }
+    },
+    {
+      "name": "Client Escalation Pipeline",
+      "name_i18n": {
+        "en": "Client Escalation Pipeline",
+        "zh": "客诉分流与大客户升级流水线"
+      },
+      "nodes": [
+        "运营部-客服",
+        "运营部-主管",
+        "运营部-经理-周航"
+      ],
+      "edges": [
+        [
+          "运营部-客服",
+          "运营部-主管"
+        ],
+        [
+          "运营部-主管",
+          "运营部-经理-周航"
+        ]
+      ],
+      "node_prompts": {
+        "运营部-客服": "建档整理客户诉求、故障复现步骤与影响范围，完成一线初筛。",
+        "运营部-主管": "按 SLA 等级研判根因与处置方案，形成标准化客户答复与补偿建议。",
+        "运营部-经理-周航": "对接重点客户完成人工沟通确认、特批签字与满意度回访闭环。"
+      }
+    }
+  ]
+}

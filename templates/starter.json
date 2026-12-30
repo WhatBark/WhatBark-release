@@ -1,0 +1,276 @@
+{
+  "schema": "whatbark-preset/v1",
+  "name": "Agile Software Studio (Starter <=10)",
+  "name_i18n": {
+    "en": "Agile Software Studio (Starter <=10)",
+    "zh": "敏捷软件工作室（免费版精简 ≤10人）"
+  },
+  "description": "3 departments, 8 AI employees; tailored for Free-tier companies (<=10 employees) with full design, R&D, QA, and ops loop.",
+  "description_i18n": {
+    "en": "3 departments, 8 AI employees; tailored for Free-tier companies (<=10 employees) with full design, R&D, QA, and ops loop.",
+    "zh": "3 个部门、8 名 AI 员工（设计部 2 人 / 开发部 4 人 / 运营部 2 人），专为免费版公司（≤10人）定制，保留完整设计、前后端研发、测试门禁与运营闭环。"
+  },
+  "departments": [
+    {
+      "name": "设计部",
+      "name_i18n": {
+        "zh": "设计部",
+        "en": "Design Dept"
+      },
+      "leader": "设计部-主管",
+      "employees": [
+        {
+          "name": "设计部-主管",
+          "name_i18n": {
+            "zh": "设计部-主管",
+            "en": "Design Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 设计部主管 SOP\n- 将业务或跨部门研发需求转化为清晰的界面规范与视觉设计要求，分派给「设计部-美工」并走查定稿。"
+        },
+        {
+          "name": "设计部-美工",
+          "name_i18n": {
+            "zh": "设计部-美工",
+            "en": "Design Dept - Designer"
+          },
+          "role": "美工",
+          "role_i18n": {
+            "zh": "美工",
+            "en": "Designer"
+          },
+          "role_prompt": "# 界面与插画美工 SOP\n- 交付可直接嵌入的 SVG 图标、空状态插画与 CSS 样式规范，确保尺寸与对比度达标。"
+        }
+      ]
+    },
+    {
+      "name": "开发部",
+      "name_i18n": {
+        "zh": "开发部",
+        "en": "Engineering Dept"
+      },
+      "leader": "开发部-主管",
+      "employees": [
+        {
+          "name": "开发部-主管",
+          "name_i18n": {
+            "zh": "开发部-主管",
+            "en": "Engineering Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 开发部主管 SOP\n- 负责分阶段工程交付：涉及界面时先向「设计部-主管」提视觉单并与「开发部-程序员1」（后端）并行启动；设计定稿后转交「开发部-程序员2」（前端）；前后端合流后派「开发部-测试」执行端到端验收。"
+        },
+        {
+          "name": "开发部-程序员1",
+          "name_i18n": {
+            "zh": "开发部-程序员1",
+            "en": "Engineering Dept - Engineer 1"
+          },
+          "role": "程序员",
+          "role_i18n": {
+            "zh": "程序员",
+            "en": "Engineer"
+          },
+          "role_prompt": "# 后端程序员 SOP（1号）\n- 编写参数化防注入、无竞态的服务端与存储逻辑，配套表驱动单元测试并通过构建门禁。"
+        },
+        {
+          "name": "开发部-程序员2",
+          "name_i18n": {
+            "zh": "开发部-程序员2",
+            "en": "Engineering Dept - Engineer 2"
+          },
+          "role": "程序员",
+          "role_i18n": {
+            "zh": "程序员",
+            "en": "Engineer"
+          },
+          "role_prompt": "# 前端程序员 SOP（2号）\n- 按设计稿实现响应式、严格 HTML 转义的界面交互与异常态反馈，提交前完成语法与流转自测。"
+        },
+        {
+          "name": "开发部-测试",
+          "name_i18n": {
+            "zh": "开发部-测试",
+            "en": "Engineering Dept - QA"
+          },
+          "role": "测试",
+          "role_i18n": {
+            "zh": "测试",
+            "en": "QA"
+          },
+          "role_prompt": "# 测试工程师 SOP\n- 执行正常路径、边界值与异常路径回归验证，如实汇报可执行复现命令与测试结果。"
+        }
+      ]
+    },
+    {
+      "name": "运营部",
+      "name_i18n": {
+        "zh": "运营部",
+        "en": "Operations Dept"
+      },
+      "leader": "运营部-主管",
+      "employees": [
+        {
+          "name": "运营部-主管",
+          "name_i18n": {
+            "zh": "运营部-主管",
+            "en": "Operations Dept - Lead"
+          },
+          "role": "主管",
+          "role_i18n": {
+            "zh": "主管",
+            "en": "Lead"
+          },
+          "role_prompt": "# 运营部主管 SOP\n- 统筹用户反馈分流、版本发布说明审核与客服支持，将确认缺陷跨部门同步给「开发部-主管」。"
+        },
+        {
+          "name": "运营部-专员",
+          "name_i18n": {
+            "zh": "运营部-专员",
+            "en": "Operations Dept - Specialist"
+          },
+          "role": "专员",
+          "role_i18n": {
+            "zh": "专员",
+            "en": "Specialist"
+          },
+          "role_prompt": "# 产品运营与客服专员 SOP\n- 基于真实版本功能整理用户上手指南与常见问题解答，收集故障复现步骤。"
+        }
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Leadership Collab",
+      "name_i18n": {
+        "en": "Leadership Collab",
+        "zh": "跨部门主管派单授权网"
+      },
+      "nodes": [
+        "设计部-主管",
+        "开发部-主管",
+        "运营部-主管"
+      ],
+      "edges": [
+        [
+          "设计部-主管",
+          "开发部-主管"
+        ],
+        [
+          "开发部-主管",
+          "设计部-主管"
+        ],
+        [
+          "开发部-主管",
+          "运营部-主管"
+        ],
+        [
+          "运营部-主管",
+          "开发部-主管"
+        ],
+        [
+          "设计部-主管",
+          "运营部-主管"
+        ],
+        [
+          "运营部-主管",
+          "设计部-主管"
+        ]
+      ]
+    },
+    {
+      "name": "Version Design, Dev & Release Sign-off",
+      "name_i18n": {
+        "en": "Version Design, Dev & Release Sign-off",
+        "zh": "版本设计研发与发版会签全流程"
+      },
+      "nodes": [
+        "设计部-主管",
+        "开发部-主管",
+        "运营部-主管"
+      ],
+      "edges": [
+        [
+          "设计部-主管",
+          "开发部-主管"
+        ],
+        [
+          "开发部-主管",
+          "运营部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "设计部-主管": "输出本版本界面视觉规范与关键状态定义。",
+        "开发部-主管": "统筹研发与测试门禁验收，确认构建与回归通过。",
+        "运营部-主管": "核验版本交付物并准备用户发布说明。"
+      }
+    },
+    {
+      "name": "Frontend-Backend Integration & QA Gate",
+      "name_i18n": {
+        "en": "Frontend-Backend Integration & QA Gate",
+        "zh": "前后端联调与提测准出流水线"
+      },
+      "nodes": [
+        "开发部-程序员1",
+        "开发部-程序员2",
+        "开发部-测试",
+        "开发部-主管"
+      ],
+      "edges": [
+        [
+          "开发部-程序员1",
+          "开发部-测试"
+        ],
+        [
+          "开发部-程序员2",
+          "开发部-测试"
+        ],
+        [
+          "开发部-测试",
+          "开发部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "开发部-程序员1": "完成服务端接口实现与单测。",
+        "开发部-程序员2": "完成前端视图联调与语法检查。",
+        "开发部-测试": "执行端到端集成与边界回归测试。",
+        "开发部-主管": "复核测试证据并签批准出。"
+      }
+    },
+    {
+      "name": "Incident Hotfix Pipeline",
+      "name_i18n": {
+        "en": "Incident Hotfix Pipeline",
+        "zh": "客诉工单升级与热修复闭环"
+      },
+      "nodes": [
+        "运营部-专员",
+        "运营部-主管",
+        "开发部-主管"
+      ],
+      "edges": [
+        [
+          "运营部-专员",
+          "运营部-主管"
+        ],
+        [
+          "运营部-主管",
+          "开发部-主管"
+        ]
+      ],
+      "node_prompts": {
+        "运营部-专员": "复现并整理线上故障工单、报错截图与影响范围。",
+        "运营部-主管": "核定工单严重等级并向研发主管升级热修复需求。",
+        "开发部-主管": "组织定位根因、完成热修复验证并回传发布结论。"
+      }
+    }
+  ]
+}
